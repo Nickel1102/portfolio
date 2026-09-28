@@ -136,10 +136,6 @@
         {
           "name": "Lackadaisy",
           "light": true
-        },
-        {
-          "name": "真珠美人魚",
-          "light": false
         }
       ]
     },
@@ -205,6 +201,10 @@
         },
         {
           "name": "吉伊卡哇",
+          "light": false
+        },
+        {
+          "name": "真珠美人魚",
           "light": false
         }
       ]
@@ -339,6 +339,10 @@
         },
         {
           "name": "Big Walk",
+          "light": false
+        },
+        {
+          "name": "皮克敏",
           "light": false
         }
       ]
