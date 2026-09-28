@@ -1,17 +1,45 @@
 {
-  "nickname": "歡迎取綽號",
+  "nickname": "總之跟鎳有關的稱呼都行",
   "tags": [
     "原創",
     "柴",
     "獸",
     "小馬",
     "鳥奴",
-    "歐美"
+    "歐美動畫"
   ],
-  "quote": "原創仔一個，歡迎各位原創仔入國！",
-  "intro": "大家好，我是阿鎳／Nickel！\n想認識更多原創仔、柴圈人、小馬迷和獸控。柴、人、獸都有畫，畫圖幾乎都是原創，極少二創。\n我人很善良，幾乎沒有雷點，平常以留言互動居多。版上廢話很多，歡迎來一起打屁！",
-  "links": [],
-  "highlights": [],
+  "quote": "我好想捏脆皮捏捏......",
+  "intro": "大家好，我是阿鎳／Nickel！\n這裡柴、人、獸都有畫，畫圖幾乎都是原創，極少二創。\n我人很善良，幾乎沒有雷點，平常以留言互動居多。版上廢話很多，歡迎來一起打哈哈！",
+  "characters": [
+    {
+      "type": "獸設",
+      "name": "汪汪",
+      "description": "米克斯狗狗\n兩邊耳朵沒有強制折哪隻可以自由折(?)",
+      "images": [
+        "images/placeholder/landscape.svg",
+        "images/placeholder/tall.svg",
+        "images/placeholder/square.svg"
+      ]
+    },
+    {
+      "type": "人設",
+      "name": "呀!",
+      "description": "女的但看起很中性\n服裝靈感是喜鵲\n衣服可以隨便換隨便穿，披肩也可以不畫",
+      "images": [
+        "images/placeholder/tall.svg",
+        "images/placeholder/square.svg"
+      ]
+    },
+    {
+      "type": "柴設",
+      "name": "實際上就是人設擬柴",
+      "description": "無口，衣服同樣可以亂穿",
+      "images": [
+        "images/placeholder/portrait.svg",
+        "images/placeholder/landscape.svg"
+      ]
+    }
+  ],
   "facts": [
     {
       "label": "名字",
@@ -36,72 +64,6 @@
     {
       "label": "身分",
       "value": "鳥奴"
-    }
-  ],
-  "groups": [],
-  "characters": [
-    {
-      "type": "獸設",
-      "name": "（佔位）獸設名字",
-      "description": "（佔位）角色介紹：物種、個性、喜好與小設定。",
-      "images": [
-        "images/placeholder/landscape.svg",
-        "images/placeholder/tall.svg",
-        "images/placeholder/square.svg"
-      ]
-    },
-    {
-      "type": "柴設",
-      "name": "（佔位）柴設名字",
-      "description": "（佔位）角色介紹：個性、服裝與小設定。",
-      "images": [
-        "images/placeholder/portrait.svg",
-        "images/placeholder/landscape.svg"
-      ]
-    },
-    {
-      "type": "人設",
-      "name": "（佔位）人設名字",
-      "description": "（佔位）角色介紹：個性、外觀與小設定。",
-      "images": [
-        "images/placeholder/tall.svg",
-        "images/placeholder/square.svg"
-      ]
-    }
-  ],
-  "musicNote": "寫幾個特別喜歡的，日文歌比較少聽。",
-  "music": [
-    "Paramore",
-    "Avril Lavigne",
-    "Matt Maeson",
-    "The Pretty Reckless",
-    "P!SCO"
-  ],
-  "interests": [],
-  "guide": [
-    {
-      "q": "喜歡私訊還是貼文互動？",
-      "a": "留言互動居多。"
-    },
-    {
-      "q": "版上都發些什麼？",
-      "a": "廢文和分享文各半，但不至於太多。版上廢話很多，歡迎來一起打屁！"
-    },
-    {
-      "q": "想認識什麼樣的朋友？",
-      "a": "原創仔、柴圈人、小馬迷、獸控，歡迎各位原創仔入國！"
-    },
-    {
-      "q": "可以約一起玩遊戲嗎？",
-      "a": "可以！麥塊、REPO、DST 等等都可以一起玩。"
-    }
-  ],
-  "dislikes": [
-    {
-      "title": "基本上沒有",
-      "items": [
-        "人很善良，幾乎沒有雷點，放心來聊天"
-      ]
     }
   ],
   "worksNote": "大部分都是歐美作品；標「淺接觸」的是只看過或玩過一點點的。",
@@ -311,6 +273,40 @@
           "name": "北投女巫",
           "light": false
         }
+      ]
+    }
+  ],
+  "musicNote": "寫幾個特別喜歡的，日文歌比較少聽。",
+  "music": [
+    "Paramore",
+    "Avril Lavigne",
+    "Matt Maeson",
+    "The Pretty Reckless",
+    "P!SCO"
+  ],
+  "guide": [
+    {
+      "q": "喜歡私訊還是貼文互動？",
+      "a": "留言互動居多。"
+    },
+    {
+      "q": "版上都發些什麼？",
+      "a": "廢文和分享文各半，但不至於太多。版上廢話很多，歡迎來一起打屁！"
+    },
+    {
+      "q": "想認識什麼樣的朋友？",
+      "a": "原創仔、柴圈人、小馬迷、獸控，歡迎各位原創仔入國！"
+    },
+    {
+      "q": "可以約一起玩遊戲嗎？",
+      "a": "可以！麥塊、REPO、DST 等等都可以一起玩。"
+    }
+  ],
+  "dislikes": [
+    {
+      "title": "基本上沒有",
+      "items": [
+        "人很善良，幾乎沒有雷點，放心來聊天"
       ]
     }
   ]
