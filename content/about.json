@@ -308,6 +308,10 @@
         {
           "name": "北投女巫",
           "light": false
+        },
+        {
+          "name": "神明便利商店",
+          "light": false
         }
       ]
     }
