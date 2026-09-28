@@ -60,7 +60,7 @@
       "category": "原創",
       "items": [
         {
-          "name": "原創",
+          "name": "我就說我是原創仔了",
           "light": false
         }
       ]
@@ -114,6 +114,14 @@
         },
         {
           "name": "樂高悟空小俠",
+          "light": false
+        },
+        {
+          "name": "The amazing digital circus",
+          "light": false
+        },
+        {
+          "name": "Knights of Guinevere",
           "light": false
         }
       ]
