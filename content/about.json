@@ -201,7 +201,7 @@
       ]
     },
     {
-      "category": "真人影集",
+      "category": "真人影集/音樂劇",
       "items": [
         {
           "name": "性愛自修室",
@@ -213,6 +213,25 @@
         },
         {
           "name": "星期三",
+          "light": false
+        },
+        {
+          "name": "勁爆女子監獄",
+          "light": false
+        },
+        {
+          "name": "絕命毒師",
+          "light": false
+        },
+        {
+          "name": "Hamilton ",
+          "light": false
+        },
+        {
+          "name": "SIX",
+          "light": false
+        },
+        {
           "light": false
         }
       ]
