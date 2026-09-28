@@ -86,105 +86,83 @@
     "description": "贖罪郵局的HO1，東雲 蒼"
   },
   {
-    "title": "範例作品 12",
-    "image": "images/placeholder/portrait.svg",
+    "title": "貓柳  靜",
+    "image": "images/立繪-1.webp",
     "category": "setting",
-    "subcategory": "角色",
-    "year": 2026,
-    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
-  },
-  {
-    "title": "範例作品 13",
-    "image": "images/placeholder/tall.svg",
-    "category": "trpg",
-    "subcategory": "立繪",
+    "subcategory": "COJ",
     "year": 2025,
-    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+    "description": "序列驅魔HO4"
   },
   {
-    "title": "範例作品 14",
-    "image": "images/placeholder/landscape.svg",
-    "category": "trpg",
-    "subcategory": "立繪",
-    "year": 2024,
-    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
-  },
-  {
-    "title": "範例作品 15",
-    "image": "images/placeholder/square.svg",
-    "category": "trpg",
-    "subcategory": "token",
-    "year": 2026,
-    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
-  },
-  {
-    "title": "範例作品 16",
-    "image": "images/placeholder/portrait.svg",
-    "category": "trpg",
-    "subcategory": "token",
-    "year": 2025,
-    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
-  },
-  {
-    "title": "範例作品 17",
-    "image": "images/placeholder/tall.svg",
+    "title": "頭貼委託",
+    "image": "images/1-1.webp",
     "category": "commission",
-    "subcategory": "頭貼",
-    "year": 2024,
-    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+    "year": 2026
   },
   {
-    "title": "範例作品 18",
-    "image": "images/placeholder/landscape.svg",
+    "title": "Q版委託",
+    "image": "images/4-1.webp",
     "category": "commission",
-    "subcategory": "頭貼",
-    "year": 2026,
-    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+    "year": 2026
   },
   {
-    "title": "範例作品 19",
-    "image": "images/placeholder/square.svg",
+    "title": "Q版委託",
+    "image": "images/5-0.webp",
     "category": "commission",
-    "subcategory": "Q版",
-    "year": 2025,
-    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+    "year": 2026
   },
   {
-    "title": "範例作品 20",
-    "image": "images/placeholder/portrait.svg",
+    "title": "Q版委託",
+    "image": "images/11-1.webp",
     "category": "commission",
-    "subcategory": "Q版",
-    "year": 2024,
-    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+    "year": 2026
   },
   {
-    "title": "範例作品 21",
-    "image": "images/placeholder/tall.svg",
-    "category": "chibi",
-    "year": 2026,
-    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+    "title": "Q版委託",
+    "image": "images/14-1.webp",
+    "category": "commission",
+    "year": 2026
   },
   {
-    "title": "範例作品 22",
-    "image": "images/placeholder/landscape.svg",
-    "category": "chibi",
-    "year": 2025,
-    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+    "title": "Q版委託",
+    "image": "images/15-1.webp",
+    "category": "commission",
+    "year": 2026
   },
   {
-    "title": "範例作品 23",
-    "image": "images/placeholder/square.svg",
-    "category": "sketch",
-    "subcategory": "日常",
-    "year": 2024,
-    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+    "title": "Q版委託",
+    "image": "images/16-1.webp",
+    "category": "commission",
+    "year": 2026
   },
   {
-    "title": "範例作品 24",
-    "image": "images/placeholder/portrait.svg",
-    "category": "sketch",
-    "subcategory": "日常",
-    "year": 2026,
-    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+    "title": "Q版委託",
+    "image": "images/17-0.webp",
+    "category": "commission",
+    "year": 2026
+  },
+  {
+    "title": "Q版委託",
+    "image": "images/18.webp",
+    "category": "commission",
+    "year": 2026
+  },
+  {
+    "title": "Q版委託",
+    "image": "images/19.webp",
+    "category": "commission",
+    "year": 2026
+  },
+  {
+    "title": "Q版委託",
+    "image": "images/20.webp",
+    "category": "commission",
+    "year": 2026
+  },
+  {
+    "title": "Q版委託",
+    "image": "images/21.webp",
+    "category": "commission",
+    "year": 2026
   }
 ]
