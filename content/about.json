@@ -167,10 +167,6 @@
       "category": "日本動畫",
       "items": [
         {
-          "name": "勇者動畫系列",
-          "light": false
-        },
-        {
           "name": "吊帶襪天使",
           "light": false
         },
@@ -179,15 +175,27 @@
           "light": false
         },
         {
-          "name": "間諜家家酒",
-          "light": false
-        },
-        {
           "name": "MyGO!!!!!",
           "light": false
         },
         {
           "name": "Ave Mujica",
+          "light": false
+        },
+        {
+          "name": "死亡筆記本",
+          "light": false
+        },
+        {
+          "name": "迷宮飯",
+          "light": false
+        },
+        {
+          "name": "魔法帽的工作室",
+          "light": false
+        },
+        {
+          "name": "吉伊卡哇",
           "light": false
         }
       ]
