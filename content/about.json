@@ -273,10 +273,6 @@
           "light": true
         },
         {
-          "name": "Your Boyfriend",
-          "light": true
-        },
-        {
           "name": "Butterfly Soup",
           "light": false
         },
@@ -298,7 +294,7 @@
       "category": "網路創作與其他",
       "items": [
         {
-          "name": "VTuber",
+          "name": "VTuber(HoloEN)",
           "light": false
         },
         {
