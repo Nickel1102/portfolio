@@ -1,0 +1,298 @@
+# ⚠ 這是 .pages.yml 的「看得到的備份」，內容完全一樣。
+# 檔名開頭有點的檔案（.pages.yml）在很多介面會被自動隱藏，
+# 如果上傳到 GitHub 時漏掉了，就用這份：在 GitHub 網頁按 Add file → Create new file，
+# 檔名輸入 .pages.yml（前面有點），再把下面全部內容貼上即可。
+# 之後修改後台設定時，以 .pages.yml 為準。
+
+# Pages CMS 後台設定（https://pagescms.org）
+# 登入 app.pagescms.org → 選擇這個 repo，左側會出現下面五個中文選單。
+# 圖片統一上傳到 images/ 資料夾。
+
+media:
+  input: images
+  output: images
+
+content:
+  # ───────── 每頁共用：名字、頭像、社群 ─────────
+  - name: site
+    label: 基本資料
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - name: name
+        label: 筆名
+        type: string
+        required: true
+      - name: nameEn
+        label: 英文名／副標
+        type: string
+      - name: avatar
+        label: 頭像
+        type: image
+      - name: socials
+        label: 社群連結（顯示在每頁頁尾）
+        type: object
+        list: true
+        fields:
+          - name: platform
+            label: 平台名稱（例：Instagram）
+            type: string
+          - name: handle
+            label: 帳號（例：@your.handle）
+            type: string
+          - name: url
+            label: 網址
+            type: string
+
+  # ───────── 關於我（首頁自介） ─────────
+  - name: about
+    label: 關於我
+    type: file
+    path: content/about.json
+    format: json
+    fields:
+      - name: nickname
+        label: 暱稱／稱呼方式
+        type: string
+      - name: tags
+        label: 興趣標籤
+        type: string
+        list: true
+      - name: quote
+        label: 座右銘
+        type: string
+      - name: intro
+        label: 自我介紹（換行會保留）
+        type: text
+      - name: characters
+        label: 我的角色（獸設／柴設／人設⋯，每個角色可放多張圖輪播）
+        type: object
+        list: true
+        fields:
+          - name: type
+            label: 分頁名稱（例：獸設）
+            type: string
+          - name: name
+            label: 角色名字
+            type: string
+          - name: description
+            label: 角色介紹（換行會保留）
+            type: text
+          - name: images
+            label: 設定圖（可多張，第一張最先顯示）
+            type: image
+            list: true
+      - name: links
+        label: 我的連結（電子名片、願望清單⋯）
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: 名稱
+            type: string
+          - name: url
+            label: 網址
+            type: string
+      - name: highlights
+        label: 經歷
+        type: string
+        list: true
+      - name: facts
+        label: 認識我（基本資料）
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: 項目（例：生日）
+            type: string
+          - name: value
+            label: 內容
+            type: string
+      - name: groups
+        label: 條列區塊（大家眼中的我、使命和理想、癖好⋯）
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: 標題
+            type: string
+          - name: items
+            label: 條列
+            type: string
+            list: true
+      - name: worksNote
+        label: 有接觸的作品：說明
+        type: string
+      - name: works
+        label: 有接觸的作品（依分類，每個分類是一個下拉選單）
+        type: object
+        list: true
+        fields:
+          - name: category
+            label: 分類名稱（例：遊戲）
+            type: string
+          - name: items
+            label: 作品
+            type: object
+            list: true
+            fields:
+              - name: name
+                label: 作品名稱
+                type: string
+              - name: light
+                label: 淺接觸
+                type: boolean
+            default: false
+      - name: musicNote
+        label: 音樂說明
+        type: string
+      - name: music
+        label: 喜歡的音樂
+        type: string
+        list: true
+      - name: interests
+        label: 興趣（點開才展開）
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: 興趣名稱
+            type: string
+          - name: body
+            label: 詳細內容
+            type: text
+      - name: guide
+        label: 互動指南
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: 問題
+            type: string
+          - name: a
+            label: 回答
+            type: text
+      - name: dislikes
+        label: 雷點
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: 標題
+            type: string
+          - name: items
+            label: 條列
+            type: string
+            list: true
+
+  # ───────── 藝廊（含原創作品） ─────────
+  - name: gallery
+    label: 藝廊
+    type: file
+    path: content/gallery.json
+    format: json
+    list: true
+    fields:
+      - name: title
+        label: 作品標題
+        type: string
+        required: true
+      - name: image
+        label: 圖片
+        type: image
+        required: true
+      - name: category
+        label: 主分類
+        type: select
+        required: true
+        options:
+          values:
+            - value: illustration
+              label: 插畫
+            - value: setting
+              label: 設定
+            - value: trpg
+              label: TRPG 素材
+            - value: commission
+              label: 委託成品
+            - value: chibi
+              label: Q版
+            - value: sketch
+              label: 速寫
+      - name: subcategory
+        label: 子分類（自由填寫，例：原創、同人；同名會歸在一起，可留空）
+        type: string
+      - name: year
+        label: 年份
+        type: number
+      - name: description
+        label: 作品說明（可留空）
+        type: text
+
+  # ───────── 委託項目 ─────────
+  - name: commissions
+    label: 委託項目
+    type: file
+    path: content/commissions.json
+    format: json
+    list: true
+    fields:
+      - name: name
+        label: 項目名稱（例：頭貼）
+        type: string
+        required: true
+      - name: open
+        label: 開放中
+        type: boolean
+        default: true
+      - name: price
+        label: 價格（例：NT$700）
+        type: string
+      - name: delivery
+        label: 交稿時間（例：約 3–4 週）
+        type: string
+      - name: image
+        label: 範例圖（可留空）
+        type: image
+      - name: description
+        label: 項目說明
+        type: text
+      - name: rules
+        label: 細項規則
+        type: string
+        list: true
+
+  # ───────── 委託頁的其他文字 ─────────
+  - name: commissionPage
+    label: 委託頁設定
+    type: file
+    path: content/commission-page.json
+    format: json
+    fields:
+      - name: greeting
+        label: 開場問候（換行會保留）
+        type: text
+      - name: contact
+        label: 聯絡方式
+        type: string
+      - name: queueUrl
+        label: 排單表網址（Trello 等，可留空）
+        type: string
+      - name: queueLabel
+        label: 排單表按鈕文字
+        type: string
+      - name: acceptNote
+        label: 接受／不接受的題材
+        type: text
+      - name: rules
+        label: 委託須知
+        type: string
+        list: true
+      - name: otherNote
+        label: 其他項目提示
+        type: string
+      - name: aftercare
+        label: 售後服務
+        type: string
+        list: true
