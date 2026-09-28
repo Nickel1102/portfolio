@@ -5,18 +5,23 @@
   "socials": [
     {
       "platform": "Facebook",
-      "handle": "@your-handle",
-      "url": "https://www.facebook.com/"
+      "handle": "歐鎳該",
+      "url": "https://www.facebook.com/fish.pig.336"
     },
     {
-      "platform": "X (Twitter)",
-      "handle": "@your_handle",
-      "url": "https://x.com/"
+      "platform": "X (Twitter) (Furry創作)",
+      "handle": "@Nickel_1102",
+      "url": "https://x.com/Nickel_1102"
     },
     {
-      "platform": "Instagram",
-      "handle": "@your.handle",
-      "url": "https://www.instagram.com/"
+      "platform": "X (Twitter) (一般創作)",
+      "handle": "@A_Ni1102",
+      "url": "https://x.com/A_Ni1102"
+    },
+    {
+      "platform": "Plurk",
+      "handle": "@PigFish1102",
+      "url": "https://www.plurk.com/PigFish1102"
     }
   ]
 }
