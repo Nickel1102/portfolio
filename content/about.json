@@ -287,6 +287,17 @@
         {
           "name": "薑餅人系列",
           "light": true
+        },
+        {
+          "name": "巴別塔聖歌",
+          "light": false
+        },
+        {
+          "name": "ARK",
+          "light": false
+        },
+        {
+          "light": false
         }
       ]
     },
