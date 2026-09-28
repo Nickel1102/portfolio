@@ -127,6 +127,10 @@
         {
           "name": "Lackadaisy",
           "light": true
+        },
+        {
+          "name": "真珠美人魚",
+          "light": false
         }
       ]
     },
@@ -154,8 +158,8 @@
           "light": false
         },
         {
-          "name": "真珠美人魚",
-          "light": true
+          "name": "荒野機器人",
+          "light": false
         }
       ]
     },
