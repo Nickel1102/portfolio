@@ -123,6 +123,10 @@
         {
           "name": "Knights of Guinevere",
           "light": false
+        },
+        {
+          "name": "Lackadaisy",
+          "light": true
         }
       ]
     },
