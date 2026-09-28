@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#e9eaed"/>
+  <g stroke="#a7b4c7" stroke-width="1" opacity=".45"><line x1="66" y1="99" x2="734" y2="99"/><line x1="66" y1="149" x2="734" y2="149"/><line x1="66" y1="199" x2="734" y2="199"/><line x1="66" y1="249" x2="734" y2="249"/><line x1="66" y1="299" x2="734" y2="299"/><line x1="66" y1="349" x2="734" y2="349"/><line x1="66" y1="399" x2="734" y2="399"/><line x1="66" y1="449" x2="734" y2="449"/><line x1="66" y1="499" x2="734" y2="499"/><line x1="66" y1="549" x2="734" y2="549"/><line x1="66" y1="599" x2="734" y2="599"/><line x1="66" y1="649" x2="734" y2="649"/><line x1="66" y1="699" x2="734" y2="699"/></g>
+  <rect x="33" y="33" width="734" height="734" fill="none" stroke="#a7b4c7" stroke-width="2"/>
+  <path d="M667 33 h57 v160 l-28 -28  l-28 28 z" fill="#1c4c70"/>
+  <text x="50%" y="387" text-anchor="middle" font-family="'Noto Serif TC','Songti TC','PMingLiU',serif" font-weight="700" font-size="53" fill="#1c4c70" letter-spacing="6">頭像佔位</text>
+  <text x="50%" y="453" text-anchor="middle" font-family="'Noto Serif TC','Songti TC','PMingLiU',serif" font-size="26" fill="#3c4258">在後台上傳你的頭像</text>
+  <text x="50%" y="723" text-anchor="middle" font-family="'Cormorant Garamond',Georgia,serif" font-style="italic" font-size="23" fill="#3c4258">avatar</text>
+</svg>

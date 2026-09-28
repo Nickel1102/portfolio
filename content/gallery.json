@@ -1,0 +1,194 @@
+[
+  {
+    "title": "範例作品 01",
+    "image": "images/placeholder/tall.svg",
+    "category": "illustration",
+    "subcategory": "原創",
+    "year": 2025,
+    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+  },
+  {
+    "title": "範例作品 02",
+    "image": "images/placeholder/landscape.svg",
+    "category": "illustration",
+    "subcategory": "原創",
+    "year": 2024,
+    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+  },
+  {
+    "title": "範例作品 03",
+    "image": "images/placeholder/square.svg",
+    "category": "illustration",
+    "subcategory": "原創",
+    "year": 2026,
+    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+  },
+  {
+    "title": "範例作品 04",
+    "image": "images/placeholder/portrait.svg",
+    "category": "illustration",
+    "subcategory": "原創",
+    "year": 2025,
+    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+  },
+  {
+    "title": "範例作品 05",
+    "image": "images/placeholder/tall.svg",
+    "category": "illustration",
+    "subcategory": "同人",
+    "year": 2024,
+    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+  },
+  {
+    "title": "範例作品 06",
+    "image": "images/placeholder/landscape.svg",
+    "category": "illustration",
+    "subcategory": "同人",
+    "year": 2026,
+    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+  },
+  {
+    "title": "範例作品 07",
+    "image": "images/placeholder/square.svg",
+    "category": "illustration",
+    "subcategory": "同人",
+    "year": 2025,
+    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+  },
+  {
+    "title": "範例作品 08",
+    "image": "images/placeholder/portrait.svg",
+    "category": "setting",
+    "subcategory": "獸設",
+    "year": 2024,
+    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+  },
+  {
+    "title": "範例作品 09",
+    "image": "images/placeholder/tall.svg",
+    "category": "setting",
+    "subcategory": "獸設",
+    "year": 2026,
+    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+  },
+  {
+    "title": "範例作品 10",
+    "image": "images/placeholder/landscape.svg",
+    "category": "setting",
+    "subcategory": "獸設",
+    "year": 2025,
+    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+  },
+  {
+    "title": "範例作品 11",
+    "image": "images/placeholder/square.svg",
+    "category": "setting",
+    "subcategory": "角色",
+    "year": 2024,
+    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+  },
+  {
+    "title": "範例作品 12",
+    "image": "images/placeholder/portrait.svg",
+    "category": "setting",
+    "subcategory": "角色",
+    "year": 2026,
+    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+  },
+  {
+    "title": "範例作品 13",
+    "image": "images/placeholder/tall.svg",
+    "category": "trpg",
+    "subcategory": "立繪",
+    "year": 2025,
+    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+  },
+  {
+    "title": "範例作品 14",
+    "image": "images/placeholder/landscape.svg",
+    "category": "trpg",
+    "subcategory": "立繪",
+    "year": 2024,
+    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+  },
+  {
+    "title": "範例作品 15",
+    "image": "images/placeholder/square.svg",
+    "category": "trpg",
+    "subcategory": "token",
+    "year": 2026,
+    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+  },
+  {
+    "title": "範例作品 16",
+    "image": "images/placeholder/portrait.svg",
+    "category": "trpg",
+    "subcategory": "token",
+    "year": 2025,
+    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+  },
+  {
+    "title": "範例作品 17",
+    "image": "images/placeholder/tall.svg",
+    "category": "commission",
+    "subcategory": "頭貼",
+    "year": 2024,
+    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+  },
+  {
+    "title": "範例作品 18",
+    "image": "images/placeholder/landscape.svg",
+    "category": "commission",
+    "subcategory": "頭貼",
+    "year": 2026,
+    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+  },
+  {
+    "title": "範例作品 19",
+    "image": "images/placeholder/square.svg",
+    "category": "commission",
+    "subcategory": "Q版",
+    "year": 2025,
+    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+  },
+  {
+    "title": "範例作品 20",
+    "image": "images/placeholder/portrait.svg",
+    "category": "commission",
+    "subcategory": "Q版",
+    "year": 2024,
+    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+  },
+  {
+    "title": "範例作品 21",
+    "image": "images/placeholder/tall.svg",
+    "category": "chibi",
+    "subcategory": "",
+    "year": 2026,
+    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+  },
+  {
+    "title": "範例作品 22",
+    "image": "images/placeholder/landscape.svg",
+    "category": "chibi",
+    "subcategory": "",
+    "year": 2025,
+    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+  },
+  {
+    "title": "範例作品 23",
+    "image": "images/placeholder/square.svg",
+    "category": "sketch",
+    "subcategory": "日常",
+    "year": 2024,
+    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+  },
+  {
+    "title": "範例作品 24",
+    "image": "images/placeholder/portrait.svg",
+    "category": "sketch",
+    "subcategory": "日常",
+    "year": 2026,
+    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+  }
+]

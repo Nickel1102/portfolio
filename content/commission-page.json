@@ -1,0 +1,20 @@
+{
+  "greeting": "（佔位）謝謝你走進這家小店！\n用幾句話說說你為什麼喜歡畫委託、希望委託人收到圖時有什麼樣的心情。",
+  "contact": "有任何問題歡迎私訊詢問：FB、X、Instagram 皆為 @your_handle（佔位）",
+  "queueUrl": "https://docs.google.com/spreadsheets/d/1jcKvQ3ReenH4BKC7isXaLeZyEmJ5j_dLDJhO7ZElBBs/edit?usp=sharing",
+  "queueLabel": "查看排單表",
+  "acceptNote": "（佔位）寫下接受與不接受的題材，例如：除了＿＿以外，人物與物種都接受。",
+  "rules": [
+    "（佔位）下單即表示同意以下規範",
+    "（佔位）付款方式與時間",
+    "（佔位）交稿與延期的處理方式",
+    "（佔位）作品使用範圍（可否商用、可否公開）",
+    "（佔位）退款規則"
+  ],
+  "otherNote": "以上項目以外的委託皆為浮動價格，歡迎私訊討論。",
+  "aftercare": [
+    "（佔位）可協助提供去背檔，用於製作個人周邊",
+    "（佔位）完稿後發現紋路漏畫或設定錯誤，可免費修改",
+    "（佔位）設定小幅更新可付費修改，大幅更新恕不受理"
+  ]
+}

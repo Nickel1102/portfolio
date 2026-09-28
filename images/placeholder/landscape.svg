@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#e9eaed"/>
+  <g stroke="#a7b4c7" stroke-width="1" opacity=".45"><line x1="74" y1="111" x2="1126" y2="111"/><line x1="74" y1="167" x2="1126" y2="167"/><line x1="74" y1="223" x2="1126" y2="223"/><line x1="74" y1="279" x2="1126" y2="279"/><line x1="74" y1="335" x2="1126" y2="335"/><line x1="74" y1="391" x2="1126" y2="391"/><line x1="74" y1="447" x2="1126" y2="447"/><line x1="74" y1="503" x2="1126" y2="503"/><line x1="74" y1="559" x2="1126" y2="559"/><line x1="74" y1="615" x2="1126" y2="615"/><line x1="74" y1="671" x2="1126" y2="671"/><line x1="74" y1="727" x2="1126" y2="727"/><line x1="74" y1="783" x2="1126" y2="783"/></g>
+  <rect x="37" y="37" width="1126" height="826" fill="none" stroke="#a7b4c7" stroke-width="2"/>
+  <path d="M1051 37 h64 v180 l-32 -32  l-32 32 z" fill="#1c4c70"/>
+  <text x="50%" y="435" text-anchor="middle" font-family="'Noto Serif TC','Songti TC','PMingLiU',serif" font-weight="700" font-size="60" fill="#1c4c70" letter-spacing="7">作品佔位</text>
+  <text x="50%" y="510" text-anchor="middle" font-family="'Noto Serif TC','Songti TC','PMingLiU',serif" font-size="30" fill="#3c4258">在後台上傳作品替換</text>
+  <text x="50%" y="813" text-anchor="middle" font-family="'Cormorant Garamond',Georgia,serif" font-style="italic" font-size="26" fill="#3c4258">4 : 3</text>
+</svg>

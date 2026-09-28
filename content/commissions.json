@@ -1,0 +1,39 @@
+[
+  {
+    "name": "頭貼",
+    "open": true,
+    "price": "待填",
+    "delivery": "待填",
+    "image": "images/placeholder/square.svg",
+    "description": "（佔位）頭貼委託說明：構圖範圍、背景處理。",
+    "rules": [
+      "（佔位）草圖修改次數與超過時的加價方式",
+      "（佔位）可否交由繪師自由發揮、需要提供的資料"
+    ]
+  },
+  {
+    "name": "Q版",
+    "open": true,
+    "price": "待填",
+    "delivery": "待填",
+    "image": "images/placeholder/portrait.svg",
+    "description": "（佔位）Q版委託說明：全身或半身、角色數量。",
+    "rules": [
+      "（佔位）加人或加道具的價格",
+      "（佔位）背景選項"
+    ]
+  },
+  {
+    "name": "獸設",
+    "open": false,
+    "price": "待填",
+    "delivery": "待填",
+    "image": "images/placeholder/landscape.svg",
+    "description": "（佔位）獸設設計委託說明：包含的視圖、色票與表情。",
+    "rules": [
+      "（佔位）可否協助設計、文字轉設定是否加價",
+      "（佔位）表情或差分的價格",
+      "（佔位）版權歸屬"
+    ]
+  }
+]

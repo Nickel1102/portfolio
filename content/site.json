@@ -1,0 +1,22 @@
+{
+  "name": "阿鎳",
+  "nameEn": "Nickel",
+  "avatar": "images/placeholder/avatar.svg",
+  "socials": [
+    {
+      "platform": "Facebook",
+      "handle": "@your-handle",
+      "url": "https://www.facebook.com/"
+    },
+    {
+      "platform": "X (Twitter)",
+      "handle": "@your_handle",
+      "url": "https://x.com/"
+    },
+    {
+      "platform": "Instagram",
+      "handle": "@your.handle",
+      "url": "https://www.instagram.com/"
+    }
+  ]
+}

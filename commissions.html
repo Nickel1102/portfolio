@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>阿鎳 Nickel｜委託</title>
+  <meta name="description" content="阿鎳／Nickel 的委託資訊：開放項目、價格、須知與排單表。">
+  <meta name="theme-color" content="#1c4c70">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="阿鎳 Nickel">
+  <meta property="og:title" content="阿鎳 Nickel｜委託">
+  <meta property="og:description" content="阿鎳／Nickel 的委託資訊：開放項目、價格、須知與排單表。">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=Noto+Serif+TC:wght@400;700;900&display=swap">
+  <style>
+/* OD-LAYOUT-PRIMITIVES v1 — structure only: display, flex/grid, overflow, wrapping, ratio.
+   Put this @layer first; product CSS outside the layer always wins. */
+@layer od-layout {
+  :where(.od-stack,.od-row,.od-row-top,.od-cluster,.od-grid,.od-field,.od-stat,.od-cell,.od-tile) > :where(*) { min-width: 0; }
+  .od-stack   { display: flex; flex-direction: column; gap: var(--od-gap, 8px); }
+  .od-row     { display: flex; align-items: center; gap: var(--od-gap, 8px); }
+  .od-row-top { display: flex; align-items: flex-start; gap: var(--od-gap, 8px); }
+  .od-cluster { display: flex; flex-wrap: wrap; align-items: center; gap: var(--od-gap, 8px); }
+  .od-fill    { flex: 1 1 0; min-width: 0; }
+  .od-fixed   { flex: none; }
+  .od-grid    { display: grid; gap: var(--od-gap, 12px); grid-template-columns: repeat(var(--od-cols, 3), minmax(0, 1fr)); }
+  .od-stat, .od-field, .od-cell { display: grid; gap: var(--od-gap, 2px); }
+  :where(.od-stat,.od-field,.od-cell) > :where(*) { display: block; }
+  .od-tile { display: grid; grid-template-rows: auto 1fr; }
+  :where(.od-tile) > :where(*) { display: block; }
+  .od-media { display: block; width: 100%; height: auto; aspect-ratio: var(--od-ratio, auto); }
+  .od-media-cover { object-fit: cover; }
+  .od-truncate { display: block; max-width: 100%; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  .od-clamp-2, .od-clamp-3 { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
+  .od-clamp-2 { -webkit-line-clamp: 2; }
+  .od-clamp-3 { -webkit-line-clamp: 3; }
+  .od-lines-2 { min-height: calc(2 * 1.4em); }
+  .od-nowrap  { white-space: nowrap; }
+  .od-keep    { word-break: keep-all; overflow-wrap: anywhere; }
+  .od-screen { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; height: 100%; }
+  .od-scroll { overflow-y: auto; overscroll-behavior: contain; min-height: 0; }
+  .od-rail { display: flex; gap: var(--od-gap, 8px); overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none;
+             padding-inline: var(--od-rail-pad, 16px); scroll-padding-inline: var(--od-rail-pad, 16px); }
+  .od-rail::-webkit-scrollbar { display: none; }
+  :where(.od-rail) > :where(*) { flex: none; scroll-snap-align: start; }
+  :where(.od-rail) > :where(:last-child) { margin-inline-end: var(--od-rail-pad, 16px); }
+  .od-spacer { flex: none; visibility: hidden; pointer-events: none; }
+  .od-touch  { min-width: 44px; min-height: 44px; }
+}
+/* /OD-LAYOUT-PRIMITIVES v1 */
+  </style>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/common.js" defer></script>
+  <script src="js/commissions.js" defer></script>
+</head>
+<body data-page-title="委託">
+  <a class="skip-link" href="#main">跳到主要內容</a>
+
+  <!-- ───────── 頁首選單（三頁共用） ───────── -->
+  <header class="site-header" id="top">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" data-bind="name">阿鎳</a>
+      <nav class="site-nav" aria-label="主選單">
+        <ul class="site-nav__list">
+          <li><a href="index.html"><span class="marker">關於我</span></a></li>
+          <li><a href="gallery.html"><span class="marker">藝廊</span></a></li>
+          <li><a href="commissions.html" aria-current="page"><span class="marker">委託</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <noscript><p class="state container">這個網站需要開啟 JavaScript 才能顯示內容。</p></noscript>
+  <main id="main">
+    <section class="section section--tight-top" aria-labelledby="page-title">
+      <div class="container">
+        <header class="section-head">
+          <div class="section-head__text">
+            <span class="folio">03 / 03</span>
+            <h1 id="page-title">委託</h1>
+          </div>
+        </header>
+
+        <div class="shop-intro">
+          <div class="shop-intro__text">
+            <p class="shop-greeting" id="shop-greeting">正在載入…</p>
+            <p class="notice" id="shop-contact" hidden></p>
+          </div>
+          <aside class="shop-side" aria-label="委託狀態">
+            <div class="tally">
+              <span class="tally__num" id="commission-tally">— / —</span>
+              <span class="tally__cap">目前開放項目</span>
+            </div>
+            <a class="btn btn--primary" id="shop-queue" href="#" target="_blank" rel="noopener noreferrer" hidden>查看排單表</a>
+            <a class="btn btn--ghost" href="#items">看委託項目</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="rules" aria-labelledby="rules-title">
+      <div class="container">
+        <header class="section-head">
+          <div class="section-head__text">
+            <span class="folio">01</span>
+            <h2 id="rules-title">委託須知</h2>
+          </div>
+        </header>
+        <details class="fold fold--box">
+          <summary><span class="marker">下單即表示同意以下規範（點開閱讀）</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+          <div class="fold__body"><ol class="rules-list" id="shop-rules"></ol></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="items" aria-labelledby="items-title">
+      <div class="container">
+        <header class="section-head">
+          <div class="section-head__text">
+            <span class="folio">02</span>
+            <h2 id="items-title">委託項目</h2>
+          </div>
+        </header>
+        <p class="accept-note" id="shop-accept" hidden></p>
+        <div class="commission-list" id="commission-list" aria-busy="true">
+          <div class="skeleton" style="height: 240px" aria-hidden="true"></div>
+          <div class="skeleton" style="height: 240px" aria-hidden="true"></div>
+        </div>
+        <p class="state" id="commission-state" hidden></p>
+        <p class="notice other-note" id="shop-other" hidden></p>
+      </div>
+    </section>
+
+    <section class="section" id="aftercare" aria-labelledby="aftercare-title">
+      <div class="container">
+        <header class="section-head">
+          <div class="section-head__text">
+            <span class="folio">03</span>
+            <h2 id="aftercare-title">售後服務</h2>
+          </div>
+        </header>
+        <ol class="rules-list" id="shop-aftercare"></ol>
+      </div>
+    </section>
+  </main>
+
+  <!-- ───────── 頁尾：社群連結（三頁共用） ───────── -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__head">
+        <h2>找到我</h2>
+      </div>
+      <ul class="socials" id="social-list"></ul>
+      <div class="site-footer__bottom">
+        <p>© <span id="footer-year">2026</span> <span data-bind="name">阿鎳</span></p>
+        <a href="#top">回到頁首 ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

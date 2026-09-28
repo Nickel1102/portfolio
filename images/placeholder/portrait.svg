@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+  <rect width="900" height="1200" fill="#e9eaed"/>
+  <g stroke="#a7b4c7" stroke-width="1" opacity=".45"><line x1="74" y1="111" x2="826" y2="111"/><line x1="74" y1="167" x2="826" y2="167"/><line x1="74" y1="223" x2="826" y2="223"/><line x1="74" y1="279" x2="826" y2="279"/><line x1="74" y1="335" x2="826" y2="335"/><line x1="74" y1="391" x2="826" y2="391"/><line x1="74" y1="447" x2="826" y2="447"/><line x1="74" y1="503" x2="826" y2="503"/><line x1="74" y1="559" x2="826" y2="559"/><line x1="74" y1="615" x2="826" y2="615"/><line x1="74" y1="671" x2="826" y2="671"/><line x1="74" y1="727" x2="826" y2="727"/><line x1="74" y1="783" x2="826" y2="783"/><line x1="74" y1="839" x2="826" y2="839"/><line x1="74" y1="895" x2="826" y2="895"/><line x1="74" y1="951" x2="826" y2="951"/><line x1="74" y1="1007" x2="826" y2="1007"/><line x1="74" y1="1063" x2="826" y2="1063"/><line x1="74" y1="1119" x2="826" y2="1119"/></g>
+  <rect x="37" y="37" width="826" height="1126" fill="none" stroke="#a7b4c7" stroke-width="2"/>
+  <path d="M751 37 h64 v180 l-32 -32  l-32 32 z" fill="#1c4c70"/>
+  <text x="50%" y="585" text-anchor="middle" font-family="'Noto Serif TC','Songti TC','PMingLiU',serif" font-weight="700" font-size="60" fill="#1c4c70" letter-spacing="7">作品佔位</text>
+  <text x="50%" y="660" text-anchor="middle" font-family="'Noto Serif TC','Songti TC','PMingLiU',serif" font-size="30" fill="#3c4258">在後台上傳作品替換</text>
+  <text x="50%" y="1113" text-anchor="middle" font-family="'Cormorant Garamond',Georgia,serif" font-style="italic" font-size="26" fill="#3c4258">3 : 4</text>
+</svg>

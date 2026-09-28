@@ -1,0 +1,317 @@
+{
+  "nickname": "歡迎取綽號",
+  "tags": [
+    "原創",
+    "柴",
+    "獸",
+    "小馬",
+    "鳥奴",
+    "歐美"
+  ],
+  "quote": "原創仔一個，歡迎各位原創仔入國！",
+  "intro": "大家好，我是阿鎳／Nickel！\n想認識更多原創仔、柴圈人、小馬迷和獸控。柴、人、獸都有畫，畫圖幾乎都是原創，極少二創。\n我人很善良，幾乎沒有雷點，平常以留言互動居多。版上廢話很多，歡迎來一起打屁！",
+  "links": [],
+  "highlights": [],
+  "facts": [
+    {
+      "label": "名字",
+      "value": "阿鎳／Nickel"
+    },
+    {
+      "label": "稱呼",
+      "value": "歡迎取綽號"
+    },
+    {
+      "label": "畫什麼",
+      "value": "柴、人、獸"
+    },
+    {
+      "label": "創作",
+      "value": "幾乎都原創"
+    },
+    {
+      "label": "喜好",
+      "value": "大部分是歐美坑"
+    },
+    {
+      "label": "身分",
+      "value": "鳥奴"
+    }
+  ],
+  "groups": [],
+  "characters": [
+    {
+      "type": "獸設",
+      "name": "（佔位）獸設名字",
+      "description": "（佔位）角色介紹：物種、個性、喜好與小設定。",
+      "images": [
+        "images/placeholder/landscape.svg",
+        "images/placeholder/tall.svg",
+        "images/placeholder/square.svg"
+      ]
+    },
+    {
+      "type": "柴設",
+      "name": "（佔位）柴設名字",
+      "description": "（佔位）角色介紹：個性、服裝與小設定。",
+      "images": [
+        "images/placeholder/portrait.svg",
+        "images/placeholder/landscape.svg"
+      ]
+    },
+    {
+      "type": "人設",
+      "name": "（佔位）人設名字",
+      "description": "（佔位）角色介紹：個性、外觀與小設定。",
+      "images": [
+        "images/placeholder/tall.svg",
+        "images/placeholder/square.svg"
+      ]
+    }
+  ],
+  "musicNote": "寫幾個特別喜歡的，日文歌比較少聽。",
+  "music": [
+    "Paramore",
+    "Avril Lavigne",
+    "Matt Maeson",
+    "The Pretty Reckless",
+    "P!SCO"
+  ],
+  "interests": [],
+  "guide": [
+    {
+      "q": "喜歡私訊還是貼文互動？",
+      "a": "留言互動居多。"
+    },
+    {
+      "q": "版上都發些什麼？",
+      "a": "廢文和分享文各半，但不至於太多。版上廢話很多，歡迎來一起打屁！"
+    },
+    {
+      "q": "想認識什麼樣的朋友？",
+      "a": "原創仔、柴圈人、小馬迷、獸控，歡迎各位原創仔入國！"
+    },
+    {
+      "q": "可以約一起玩遊戲嗎？",
+      "a": "可以！麥塊、REPO、DST 等等都可以一起玩。"
+    }
+  ],
+  "dislikes": [
+    {
+      "title": "基本上沒有",
+      "items": [
+        "人很善良，幾乎沒有雷點，放心來聊天"
+      ]
+    }
+  ],
+  "worksNote": "大部分都是歐美作品；標「淺接觸」的是只看過或玩過一點點的。",
+  "works": [
+    {
+      "category": "原創",
+      "items": [
+        {
+          "name": "原創",
+          "light": false
+        }
+      ]
+    },
+    {
+      "category": "歐美動畫影集",
+      "items": [
+        {
+          "name": "MLP",
+          "light": false
+        },
+        {
+          "name": "Steven Universe",
+          "light": false
+        },
+        {
+          "name": "Hazbin Hotel",
+          "light": false
+        },
+        {
+          "name": "Helluva Boss",
+          "light": false
+        },
+        {
+          "name": "She-Ra",
+          "light": false
+        },
+        {
+          "name": "The Owl House",
+          "light": false
+        },
+        {
+          "name": "龍的王子",
+          "light": false
+        },
+        {
+          "name": "奇幻沼澤",
+          "light": false
+        },
+        {
+          "name": "奧術",
+          "light": false
+        },
+        {
+          "name": "Hilda",
+          "light": false
+        },
+        {
+          "name": "旋風忍者",
+          "light": true
+        },
+        {
+          "name": "樂高悟空小俠",
+          "light": false
+        }
+      ]
+    },
+    {
+      "category": "動畫電影",
+      "items": [
+        {
+          "name": "馴龍高手",
+          "light": false
+        },
+        {
+          "name": "蜘蛛人：新宇宙／穿越新宇宙",
+          "light": false
+        },
+        {
+          "name": "魔法滿屋",
+          "light": false
+        },
+        {
+          "name": "青春養成記",
+          "light": false
+        },
+        {
+          "name": "獵魔女團",
+          "light": false
+        },
+        {
+          "name": "真珠美人魚",
+          "light": true
+        }
+      ]
+    },
+    {
+      "category": "日本動畫",
+      "items": [
+        {
+          "name": "勇者動畫系列",
+          "light": false
+        },
+        {
+          "name": "吊帶襪天使",
+          "light": false
+        },
+        {
+          "name": "寶石之國",
+          "light": false
+        },
+        {
+          "name": "間諜家家酒",
+          "light": false
+        },
+        {
+          "name": "MyGO!!!!!",
+          "light": false
+        },
+        {
+          "name": "Ave Mujica",
+          "light": false
+        }
+      ]
+    },
+    {
+      "category": "真人影集",
+      "items": [
+        {
+          "name": "性愛自修室",
+          "light": false
+        },
+        {
+          "name": "好預兆",
+          "light": false
+        },
+        {
+          "name": "星期三",
+          "light": false
+        }
+      ]
+    },
+    {
+      "category": "遊戲",
+      "items": [
+        {
+          "name": "麥塊",
+          "light": false
+        },
+        {
+          "name": "REPO",
+          "light": false
+        },
+        {
+          "name": "DST",
+          "light": false
+        },
+        {
+          "name": "Undertale",
+          "light": true
+        },
+        {
+          "name": "Helltaker",
+          "light": false
+        },
+        {
+          "name": "FNF",
+          "light": true
+        },
+        {
+          "name": "Your Boyfriend",
+          "light": true
+        },
+        {
+          "name": "Butterfly Soup",
+          "light": false
+        },
+        {
+          "name": "逆轉裁判",
+          "light": false
+        },
+        {
+          "name": "傳送門",
+          "light": false
+        },
+        {
+          "name": "薑餅人系列",
+          "light": true
+        }
+      ]
+    },
+    {
+      "category": "網路創作與其他",
+      "items": [
+        {
+          "name": "VTuber",
+          "light": false
+        },
+        {
+          "name": "Alan Becker",
+          "light": false
+        },
+        {
+          "name": "RHG",
+          "light": true
+        },
+        {
+          "name": "北投女巫",
+          "light": false
+        }
+      ]
+    }
+  ]
+}
