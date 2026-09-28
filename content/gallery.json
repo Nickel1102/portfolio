@@ -1,91 +1,89 @@
 [
   {
-    "title": "範例作品 01",
-    "image": "images/placeholder/tall.svg",
+    "title": "NiCE 2 認親卡",
+    "image": "images/nice.webp",
     "category": "illustration",
     "subcategory": "原創",
-    "year": 2025,
-    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+    "year": 2026
   },
   {
-    "title": "範例作品 02",
-    "image": "images/placeholder/landscape.svg",
+    "title": "發財車車",
+    "image": "images/260720.webp",
     "category": "illustration",
-    "subcategory": "原創",
-    "year": 2024,
-    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
-  },
-  {
-    "title": "範例作品 03",
-    "image": "images/placeholder/square.svg",
-    "category": "illustration",
-    "subcategory": "原創",
+    "subcategory": "COJ",
     "year": 2026,
-    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+    "description": "跟夜鷺的圖換圖"
   },
   {
-    "title": "範例作品 04",
-    "image": "images/placeholder/portrait.svg",
+    "title": "FIRE",
+    "image": "images/260704.webp",
     "category": "illustration",
-    "subcategory": "原創",
-    "year": 2025,
-    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
-  },
-  {
-    "title": "範例作品 05",
-    "image": "images/placeholder/tall.svg",
-    "category": "illustration",
-    "subcategory": "同人",
-    "year": 2024,
-    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
-  },
-  {
-    "title": "範例作品 06",
-    "image": "images/placeholder/landscape.svg",
-    "category": "illustration",
-    "subcategory": "同人",
+    "subcategory": "Artfight",
     "year": 2026,
-    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+    "description": "AF反擊\n角色作者: unusualdeity"
   },
   {
-    "title": "範例作品 07",
-    "image": "images/placeholder/square.svg",
+    "title": " Yeehaw！",
+    "image": "images/260705.webp",
     "category": "illustration",
-    "subcategory": "同人",
-    "year": 2025,
-    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
-  },
-  {
-    "title": "範例作品 08",
-    "image": "images/placeholder/portrait.svg",
-    "category": "setting",
-    "subcategory": "獸設",
-    "year": 2024,
-    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
-  },
-  {
-    "title": "範例作品 09",
-    "image": "images/placeholder/tall.svg",
-    "category": "setting",
-    "subcategory": "獸設",
+    "subcategory": "Artfight",
     "year": 2026,
-    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+    "description": "AF攻擊\n角色作者: Renznothere"
   },
   {
-    "title": "範例作品 10",
-    "image": "images/placeholder/landscape.svg",
-    "category": "setting",
-    "subcategory": "獸設",
+    "title": ":D",
+    "image": "images/250710(1).webp",
+    "category": "illustration",
+    "subcategory": "Artfight",
     "year": 2025,
-    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+    "description": "AF反擊\n角色作者: FalseNeutral"
   },
   {
-    "title": "範例作品 11",
-    "image": "images/placeholder/square.svg",
+    "title": "驢龍本體",
+    "image": "images/260613.webp",
+    "category": "illustration",
+    "year": 2026,
+    "description": "給驢龍的贈圖"
+  },
+  {
+    "title": "傑特^^",
+    "image": "images/傑特純色.webp",
     "category": "setting",
-    "subcategory": "角色",
-    "year": 2024,
-    "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
+    "subcategory": "COJ",
+    "year": 2025,
+    "description": "傑特是我的COJ VOID孩，嘻嘻仿生人HO4"
+  },
+  {
+    "title": "傑特戰鬥",
+    "image": "images/傑特戰鬥.webp",
+    "category": "setting",
+    "subcategory": "COJ",
+    "year": 2025,
+    "description": "傑特戰鬥立繪"
+  },
+  {
+    "title": "VOID  Pony",
+    "image": "images/pony.webp",
+    "category": "illustration",
+    "subcategory": "COJ",
+    "year": 2025,
+    "description": "VOID的4HO都變成小馬了!"
+  },
+  {
+    "title": "凌",
+    "image": "images/立.webp",
+    "category": "setting",
+    "subcategory": "COJ",
+    "year": 2026,
+    "description": "四季配送HO4，凌"
+  },
+  {
+    "title": "東雲  蒼",
+    "image": "images/1234.webp",
+    "category": "setting",
+    "subcategory": "COJ",
+    "year": 2026,
+    "description": "贖罪郵局的HO1，東雲 蒼"
   },
   {
     "title": "範例作品 12",
@@ -163,7 +161,6 @@
     "title": "範例作品 21",
     "image": "images/placeholder/tall.svg",
     "category": "chibi",
-    "subcategory": "",
     "year": 2026,
     "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
   },
@@ -171,7 +168,6 @@
     "title": "範例作品 22",
     "image": "images/placeholder/landscape.svg",
     "category": "chibi",
-    "subcategory": "",
     "year": 2025,
     "description": "（佔位文字）作品說明：創作背景、媒材或小故事，可留空。"
   },
