@@ -16,9 +16,8 @@
       "name": "汪汪",
       "description": "米克斯狗狗\n兩邊耳朵沒有強制折哪隻可以自由折(?)",
       "images": [
-        "images/placeholder/landscape.svg",
-        "images/placeholder/tall.svg",
-        "images/placeholder/square.svg"
+        "images/260920.webp",
+        "images/260923.webp"
       ]
     },
     {
@@ -26,8 +25,9 @@
       "name": "呀!",
       "description": "女的但看起很中性\n服裝靈感是喜鵲\n衣服可以隨便換隨便穿，披肩也可以不畫",
       "images": [
-        "images/placeholder/tall.svg",
-        "images/placeholder/square.svg"
+        "images/250125.webp",
+        "images/25925.webp",
+        "images/image-39.webp"
       ]
     },
     {
@@ -35,8 +35,7 @@
       "name": "實際上就是人設擬柴",
       "description": "無口，衣服同樣可以亂穿",
       "images": [
-        "images/placeholder/portrait.svg",
-        "images/placeholder/landscape.svg"
+        "images/250307.webp"
       ]
     }
   ],
