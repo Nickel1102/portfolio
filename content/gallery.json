@@ -218,5 +218,13 @@
     "image": "images/260825-2.webp",
     "category": "illustration",
     "year": 2026
+  },
+  {
+    "title": "Roza",
+    "image": "images/260929.png",
+    "category": "illustration",
+    "subcategory": "DND",
+    "year": 2026,
+    "description": "DND孩，他讀斯翠海文"
   }
 ]
