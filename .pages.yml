@@ -253,8 +253,12 @@ content:
         label: 交稿時間（例：約 3–4 週）
         type: string
       - name: image
-        label: 範例圖（可留空）
+        label: 範例圖・封面（第一張，顯示在卡片上；可留空）
         type: image
+      - name: images
+        label: 更多範例圖（可放很多張，點開封面後可左右切換）
+        type: image
+        list: true
       - name: description
         label: 項目說明
         type: text
