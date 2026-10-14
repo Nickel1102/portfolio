@@ -834,6 +834,18 @@ button { font: inherit; color: inherit; }
   align-self: start;
 }
 .commission__media img { display: block; width: 100%; height: auto; }
+.commission__media { position: relative; }
+/* 多張範例圖時，右下角標出張數 */
+.commission__count {
+  position: absolute;
+  right: var(--space-2);
+  bottom: var(--space-2);
+  padding: 2px var(--space-2);
+  background: var(--c-navy);
+  color: #fff;
+  font-size: var(--fs-xs, 13px);
+  line-height: 1.6;
+}
 .commission__body { display: grid; gap: var(--space-4); align-content: start; }
 .commission__head {
   display: flex;
