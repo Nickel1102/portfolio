@@ -2,7 +2,7 @@
   {
     "name": "Q版",
     "open": true,
-    "price": "300+",
+    "price": "300",
     "delivery": "3~10日",
     "image": "images/17-0-1.webp",
     "images": [
@@ -35,7 +35,7 @@
   {
     "name": "高彩背景頭貼",
     "open": true,
-    "price": "400+",
+    "price": "400",
     "delivery": "3~10日",
     "image": "images/7.webp",
     "description": "可以指定線稿和背景的顏色"
