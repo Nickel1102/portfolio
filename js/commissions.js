@@ -7,6 +7,9 @@
   const $ = (id) => document.getElementById(id);
   const clean = (list) => asList(list).filter((x) => x !== null && x !== undefined && x !== '');
   const liList = (items) => items.map((t) => `<li><span>${esc(t)}</span></li>`).join('');
+  const imgOf = (x) => (typeof x === 'string' ? x : x && (x.image || x.src)) || '';
+  /* 封面（image）＋更多範例圖（images），去掉重複與空值 */
+  const photosOf = (it) => [...new Set([it.image, ...clean(it.images).map(imgOf)].filter(Boolean))];
 
   /* ── 頁面文字 ── */
   loadJSON('content/commission-page.json').then((p) => {
@@ -56,18 +59,20 @@
   loadJSON('content/commissions.json').then((data) => {
     // 開放中的排前面，其餘維持後台順序
     items = asList(data).filter((it) => it && it.name)
-      .map((it, i) => ({ ...it, open: it.open === true || it.open === 'true', i }))
+      .map((it, i) => ({ ...it, open: it.open === true || it.open === 'true', photos: photosOf(it), i }))
       .sort((a, b) => (b.open - a.open) || (a.i - b.i));
     const openCount = items.filter((it) => it.open).length;
     $('commission-tally').textContent = `${openCount} / ${items.length}`;
 
     list.innerHTML = items.map((it, idx) => {
       const rules = clean(it.rules);
+      const n = it.photos.length;
       return `
-      <article class="commission ${it.open ? 'is-open' : 'is-closed'}${it.image ? '' : ' commission--no-media'}" aria-labelledby="c-${idx}">
-        ${it.image ? `
-        <button class="commission__media" type="button" data-index="${idx}" aria-label="放大範例圖：${esc(it.name)}">
-          <img src="${esc(src(it.image))}" alt="${esc(it.name)} 範例圖" loading="lazy" decoding="async">
+      <article class="commission ${it.open ? 'is-open' : 'is-closed'}${n ? '' : ' commission--no-media'}" aria-labelledby="c-${idx}">
+        ${n ? `
+        <button class="commission__media" type="button" data-index="${idx}" aria-label="放大範例圖：${esc(it.name)}${n > 1 ? `，共 ${n} 張` : ''}">
+          <img src="${esc(src(it.photos[0]))}" alt="${esc(it.name)} 範例圖" loading="lazy" decoding="async">
+          ${n > 1 ? `<span class="commission__count od-nowrap" aria-hidden="true">共 ${n} 張</span>` : ''}
         </button>` : ''}
         <div class="commission__body">
           <div class="commission__head">
@@ -98,14 +103,16 @@
   list.addEventListener('click', (e) => {
     const btn = e.target.closest('[data-index]');
     if (!btn) return;
-    const withImg = items.map((it, idx) => ({ it, idx })).filter((x) => x.it.image);
-    const gallery = withImg.map(({ it }) => ({
-      image: it.image,
-      title: `${it.name} 範例`,
+    // 只翻這個委託項目自己的範例圖
+    const it = items[Number(btn.dataset.index)];
+    if (!it || !it.photos.length) return;
+    const n = it.photos.length;
+    const gallery = it.photos.map((im, k) => ({
+      image: im,
+      title: `${it.name} 範例${n > 1 ? ` ${k + 1}` : ''}`,
       meta: `${it.open ? '開放中' : '已關閉'}${it.price ? ` · ${it.price}` : ''}`,
-      text: it.description,
+      text: k === 0 ? it.description : '',
     }));
-    const pos = withImg.findIndex((x) => x.idx === Number(btn.dataset.index));
-    lightbox.open(gallery, Math.max(pos, 0), btn);
+    lightbox.open(gallery, 0, btn);
   });
 })();
