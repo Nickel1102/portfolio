@@ -5,6 +5,12 @@
     "price": "300+",
     "delivery": "3~10日",
     "image": "images/17-0-1.webp",
+    "images": [
+      "images/5-0-1.webp",
+      "images/18-1.webp",
+      "images/21-1.webp",
+      "images/14-1-1.webp"
+    ],
     "description": "就是Q版，複雜設會進行簡化，\n一律提供透明檔",
     "rules": [
       "加餐具50",
