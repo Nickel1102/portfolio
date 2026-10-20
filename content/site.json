@@ -32,6 +32,11 @@
       "platform": "FurYCH",
       "handle": "nickel",
       "url": "https://furych.com/artists/nickel"
+    },
+    {
+      "platform": "Bluesky",
+      "handle": "@nickel112.bsky.social",
+      "url": "https://bsky.app/profile/nickel112.bsky.social"
     }
   ]
 }
