@@ -37,6 +37,11 @@
       "platform": "Bluesky",
       "handle": "@nickel112.bsky.social",
       "url": "https://bsky.app/profile/nickel112.bsky.social"
+    },
+    {
+      "platform": "Threads",
+      "handle": "@nickel._.1102",
+      "url": "https://www.threads.com/@nickel._.1102"
     }
   ]
 }
