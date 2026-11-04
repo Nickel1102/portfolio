@@ -122,10 +122,10 @@ content:
             type: string
             list: true
       - name: worksNote
-        label: 有接觸的作品：說明
+        label: 有坑的作品：說明
         type: string
       - name: works
-        label: 有接觸的作品（依分類，每個分類是一個下拉選單）
+        label: 有坑的作品（依分類，每個分類是一個下拉選單）
         type: object
         list: true
         fields:
@@ -141,7 +141,7 @@ content:
                 label: 作品名稱
                 type: string
               - name: light
-                label: 淺接觸
+                label: 淺坑
                 type: boolean
             default: false
       - name: musicNote
@@ -266,6 +266,37 @@ content:
         label: 細項規則
         type: string
         list: true
+
+  # ───────── 存錢筒（委託頁最下方） ─────────
+  - name: savings
+    label: 存錢筒
+    type: file
+    path: content/savings.json
+    format: json
+    fields:
+      - name: title
+        label: 存錢筒名稱（例：夢想獸裝基金）
+        type: string
+      - name: goal
+        label: 目標金額（例：50000）
+        type: number
+      - name: note
+        label: 一句話說明（可留空）
+        type: text
+      - name: entries
+        label: 存入紀錄（每存一筆就新增一列；總額自動加總，花掉的話填負數）
+        type: object
+        list: true
+        fields:
+          - name: date
+            label: 日期
+            type: date
+          - name: amount
+            label: 金額
+            type: number
+          - name: note
+            label: 備註（例：頭貼委託）
+            type: string
 
   # ───────── 委託頁的其他文字 ─────────
   - name: commissionPage
