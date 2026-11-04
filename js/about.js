@@ -195,7 +195,7 @@
     initCharacters(a.characters);
 
     /* 坑單與音樂 */
-    /* 有接觸的作品：每個分類一個下拉選單 */
+    /* 有坑的作品：每個分類一個下拉選單 */
     const isLight = (x) => x && (x.light === true || x.light === 'true');
     const groupsOfWorks = clean(a.works)
       .map((g) => ({ category: g.category || '其他', items: clean(g.items).map((x) => (typeof x === 'string' ? { name: x } : x)).filter((x) => x.name) }))
@@ -209,7 +209,7 @@
           ${icons.plus}
         </summary>
         <div class="fold__body works-fold__body">
-          <ul class="fandom-list">${g.items.map((f) => `<li class="tag${isLight(f) ? ' tag--light' : ''}"><span>${esc(f.name)}</span>${isLight(f) ? '<small class="tag__note">淺接觸</small>' : ''}</li>`).join('')}</ul>
+          <ul class="fandom-list">${g.items.map((f) => `<li class="tag${isLight(f) ? ' tag--light' : ''}"><span>${esc(f.name)}</span>${isLight(f) ? '<small class="tag__note">淺坑</small>' : ''}</li>`).join('')}</ul>
         </div>
       </details>`).join('');
     const fNote = $('fandom-note');

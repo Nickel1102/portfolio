@@ -144,7 +144,8 @@
 
   /* ── 啟動 ── */
   loadJSON(PATH).then((data) => {
-    items = asList(data).filter((it) => it && it.image);
+    // 後台新增的作品會接在清單最後面，所以反轉順序：最新上傳的排在最上面
+    items = asList(data).filter((it) => it && it.image).reverse();
     renderTabs();
     select(location.hash.slice(1) || 'all', { updateHash: false });
   }).catch(() => {

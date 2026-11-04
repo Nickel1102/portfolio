@@ -145,6 +145,17 @@ window.Site = (() => {
       : '<li class="state">社群連結整理中。</li>';
   }
 
+  /* 回到頁首：頁首選單是 sticky，用 #top 錨點不會捲動，所以改用 scrollTo */
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href="#top"]');
+    if (!a) return;
+    e.preventDefault();
+    const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' });
+    const brand = document.querySelector('.brand');
+    if (brand) brand.focus({ preventScroll: true });
+  });
+
   const year = document.getElementById('footer-year');
   if (year) year.textContent = new Date().getFullYear();
 
