@@ -51,10 +51,11 @@
 }
 /* /OD-LAYOUT-PRIMITIVES v1 */
   </style>
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/common.js" defer></script>
-  <script src="js/commissions.js" defer></script>
-  <script src="js/savings.js" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=20261104">
+  <link rel="stylesheet" href="css/savings.css?v=20261104">
+  <script src="js/common.js?v=20261104" defer></script>
+  <script src="js/commissions.js?v=20261104" defer></script>
+  <script src="js/savings.js?v=20261104" defer></script>
 </head>
 <body data-page-title="委託">
   <a class="skip-link" href="#main">跳到主要內容</a>
@@ -88,6 +89,38 @@
           <div class="shop-intro__text">
             <p class="shop-greeting" id="shop-greeting">正在載入…</p>
             <p class="notice" id="shop-contact" hidden></p>
+            <div class="piggy" id="piggy" aria-busy="true">
+          <figure class="piggy__art">
+            <svg id="piggy-art" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="存錢筒">
+              <defs>
+                <clipPath id="piggy-clip"><circle cx="100" cy="100" r="90"/></clipPath>
+              </defs>
+              <circle class="pg-body" fill="#dadbe0" cx="100" cy="100" r="90"/>
+              <g clip-path="url(#piggy-clip)">
+                <g class="piggy__level">
+                  <path class="piggy__wave piggy__wave--back" fill="#46a5d5" fill-opacity="0.4" d="M-60 6 Q-45 -2 -30 6 T0 6 T30 6 T60 6 T90 6 T120 6 T150 6 T180 6 T210 6 T240 6 T270 6 T300 6 V230 H-60 Z"/>
+                  <path class="piggy__wave" fill="#6dfffe" d="M-60 6 Q-45 -2 -30 6 T0 6 T30 6 T60 6 T90 6 T120 6 T150 6 T180 6 T210 6 T240 6 T270 6 T300 6 V230 H-60 Z"/>
+                </g>
+              </g>
+              <circle class="pg-outline" fill="none" stroke="#1c4c70" stroke-width="1" cx="100" cy="100" r="90"/>
+              <text id="piggy-pct" class="piggy__pct" x="100" y="100" text-anchor="middle" dominant-baseline="central">0%</text>
+            </svg>
+          </figure>
+          <div class="piggy__body">
+            <p class="piggy__title" id="piggy-name"></p>
+            <p class="piggy__amount"><span id="piggy-saved">NT$ —</span> <small id="piggy-goal"></small></p>
+            <div class="piggy__bar" id="piggy-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="存錢進度">
+              <span class="piggy__bar-fill"></span>
+              <i style="left:25%"></i><i style="left:50%"></i><i style="left:75%"></i>
+            </div>
+            <p class="piggy__meta" id="piggy-meta"></p>
+            <p class="piggy__note" id="piggy-note" hidden></p>
+            <details class="piggy-fold" id="piggy-log" hidden>
+              <summary id="piggy-log-count">存入紀錄</summary>
+              <ul class="piggy-log" id="piggy-log-list"></ul>
+            </details>
+          </div>
+        </div>
           </div>
           <aside class="shop-side" aria-label="委託狀態">
             <div class="tally">
@@ -96,7 +129,6 @@
             </div>
             <a class="btn btn--primary" id="shop-queue" href="#" target="_blank" rel="noopener noreferrer" hidden>查看排單表</a>
             <a class="btn btn--ghost" href="#items">看委託項目</a>
-            <a class="btn btn--ghost" href="#piggy-section">看存錢筒</a>
           </aside>
         </div>
       </div>
@@ -147,48 +179,6 @@
       </div>
     </section>
 
-    <section class="section" id="piggy-section" aria-labelledby="piggy-title">
-      <div class="container">
-        <header class="section-head">
-          <div class="section-head__text">
-            <span class="folio">04</span>
-            <h2 id="piggy-title">存錢筒</h2>
-          </div>
-        </header>
-        <div class="piggy" id="piggy" aria-busy="true">
-          <figure class="piggy__art">
-            <svg id="piggy-art" viewBox="0 0 200 200" role="img" aria-label="存錢筒">
-              <defs>
-                <clipPath id="piggy-clip"><circle cx="100" cy="100" r="90"/></clipPath>
-              </defs>
-              <circle class="pg-body" cx="100" cy="100" r="90"/>
-              <g clip-path="url(#piggy-clip)">
-                <g class="piggy__level">
-                  <path class="piggy__wave piggy__wave--back" d="M-60 6 Q-45 -2 -30 6 T0 6 T30 6 T60 6 T90 6 T120 6 T150 6 T180 6 T210 6 T240 6 T270 6 T300 6 V230 H-60 Z"/>
-                  <path class="piggy__wave" d="M-60 6 Q-45 -2 -30 6 T0 6 T30 6 T60 6 T90 6 T120 6 T150 6 T180 6 T210 6 T240 6 T270 6 T300 6 V230 H-60 Z"/>
-                </g>
-              </g>
-              <circle class="pg-outline" cx="100" cy="100" r="90"/>
-              <text id="piggy-pct" class="piggy__pct" x="100" y="100" text-anchor="middle" dominant-baseline="central">0%</text>
-            </svg>
-          </figure>
-          <div class="piggy__body">
-            <p class="piggy__title" id="piggy-name"></p>
-            <p class="piggy__amount"><span id="piggy-saved">NT$ —</span> <small id="piggy-goal"></small></p>
-            <div class="piggy__bar" id="piggy-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="存錢進度">
-              <span class="piggy__bar-fill"></span>
-              <i style="left:25%"></i><i style="left:50%"></i><i style="left:75%"></i>
-            </div>
-            <p class="piggy__meta" id="piggy-meta"></p>
-            <p class="piggy__note" id="piggy-note" hidden></p>
-            <details class="piggy-fold" id="piggy-log" hidden>
-              <summary id="piggy-log-count">存入紀錄</summary>
-              <ul class="piggy-log" id="piggy-log-list"></ul>
-            </details>
-          </div>
-        </div>
-      </div>
-    </section>
   </main>
 
   <!-- ───────── 頁尾：社群連結（三頁共用） ───────── -->
