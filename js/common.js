@@ -46,6 +46,7 @@ window.Site = (() => {
           </div>
           <h2 class="lightbox__title" id="lb-title"></h2>
           <p class="lightbox__meta"></p>
+          <div class="lightbox__variants" role="group" aria-label="切換差分" hidden></div>
           <p class="lightbox__desc"></p>
           <div class="lightbox__nav">
             <button class="btn btn--ghost" type="button" data-lb="prev">${icons.prev}上一張</button>
@@ -57,7 +58,7 @@ window.Site = (() => {
 
     const q = (s) => dialog.querySelector(s);
     const img = q('.lightbox__img');
-    const els = { title: q('.lightbox__title'), meta: q('.lightbox__meta'), desc: q('.lightbox__desc'), counter: q('.lightbox__counter'), prev: q('[data-lb="prev"]'), next: q('[data-lb="next"]'), close: q('[data-lb="close"]') };
+    const els = { title: q('.lightbox__title'), meta: q('.lightbox__meta'), desc: q('.lightbox__desc'), counter: q('.lightbox__counter'), variants: q('.lightbox__variants'), prev: q('[data-lb="prev"]'), next: q('[data-lb="next"]'), close: q('[data-lb="close"]') };
     const state = { list: [], index: 0, trigger: null };
 
     img.addEventListener('load', () => img.classList.remove('is-loading'));
@@ -74,11 +75,26 @@ window.Site = (() => {
       els.meta.hidden = !item.meta;
       els.desc.textContent = item.text || '';
       els.desc.hidden = !item.text;
+      /* 差分：同一件作品的多張版本，用按鈕切換 */
+      const vars = (item.variants || []).filter(Boolean);
+      els.variants.hidden = vars.length < 2;
+      els.variants.innerHTML = vars.length < 2 ? '' : vars.map((v, k) =>
+        `<button class="chip" type="button" data-variant="${k}" aria-pressed="${k === 0}">${k === 0 ? '原圖' : `差分 ${k}`}</button>`).join('');
       els.counter.textContent = `${state.index + 1} / ${n}`;
       els.prev.hidden = n < 2;
       els.next.hidden = n < 2;
     }
 
+    els.variants.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-variant]');
+      if (!b) return;
+      const item = state.list[state.index];
+      const k = Number(b.dataset.variant);
+      img.classList.add('is-loading');
+      img.src = src(item.variants[k]);
+      img.alt = `${item.title || '作品'}${k ? `（差分 ${k}）` : ''}`;
+      els.variants.querySelectorAll('[data-variant]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    });
     els.prev.addEventListener('click', () => show(state.index - 1));
     els.next.addEventListener('click', () => show(state.index + 1));
     els.close.addEventListener('click', () => dialog.close());

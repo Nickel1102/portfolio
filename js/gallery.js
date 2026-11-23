@@ -36,6 +36,7 @@
 
   const inCat = () => (cat === 'all' ? items : items.filter((it) => it.category === cat));
   const current = () => inCat().filter((it) => sub === 'all' || (it.subcategory || '') === sub);
+  const variantsOf = (it) => [...new Set([it.image, ...asList(it.variants).map((v) => (typeof v === 'string' ? v : v && (v.image || v.src)))].filter(Boolean))];
   const metaOf = (it) => [catLabel(it.category), it.subcategory, it.year].filter(Boolean).join(' · ');
 
   function renderTabs() {
@@ -64,7 +65,8 @@
     const visible = list.slice(0, shown);
     grid.innerHTML = visible.map((it, i) => `
       <div class="piece">
-        <button class="piece__btn" type="button" data-index="${i}" aria-label="放大檢視：${esc(it.title || '作品')}，${esc(metaOf(it))}">
+        <button class="piece__btn" type="button" data-index="${i}" aria-label="放大檢視：${esc(it.title || '作品')}，${esc(metaOf(it))}${variantsOf(it).length > 1 ? `，有 ${variantsOf(it).length - 1} 張差分` : ''}">
+          ${variantsOf(it).length > 1 ? `<span class="piece__badge" aria-hidden="true">差分 ${variantsOf(it).length - 1}</span>` : ''}
           <img src="${esc(src(it.image))}" alt="${esc(it.title || '作品')}" loading="lazy" decoding="async">
           <span class="piece__overlay" aria-hidden="true">
             <svg class="piece__zoom" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5M11 8.5v5M8.5 11h5"/></svg>
@@ -137,7 +139,7 @@
   grid.addEventListener('click', (e) => {
     const btn = e.target.closest('[data-index]');
     if (!btn) return;
-    const list = current().map((it) => ({ image: it.image, title: it.title, meta: metaOf(it), text: it.description }));
+    const list = current().map((it) => ({ image: it.image, variants: variantsOf(it), title: it.title, meta: metaOf(it), text: it.description }));
     lightbox.open(list, Number(btn.dataset.index), btn);
   });
   window.addEventListener('hashchange', () => select(location.hash.slice(1), { updateHash: false }));

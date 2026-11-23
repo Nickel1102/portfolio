@@ -6,7 +6,15 @@
   const { esc, asList, src, loadJSON, errorHTML, icons, lightbox } = window.Site;
   const $ = (id) => document.getElementById(id);
   const clean = (list) => asList(list).filter((x) => x !== null && x !== undefined && x !== '');
-  const liList = (items) => items.map((t) => `<li><span>${esc(t)}</span></li>`).join('');
+  /* 文字裡用 ((…)) 包起來的部分顯示成小字註記 */
+  const fmt = (t) => esc(t).replace(/\(\((.+?)\)\)/g, '<small class="note-small">$1</small>');
+  const liList = (items) => items.map((t) => `<li><span>${fmt(t)}</span></li>`).join('');
+  const cell = (v) => {
+    const t = String(v ?? '');
+    if (t.startsWith('✓')) return `<span class="lic-mark lic-mark--yes" aria-label="可">✓</span>${fmt(t.slice(1))}`;
+    if (t.startsWith('✗')) return `<span class="lic-mark lic-mark--no" aria-label="不可">✗</span>${fmt(t.slice(1))}`;
+    return fmt(t);
+  };
   const imgOf = (x) => (typeof x === 'string' ? x : x && (x.image || x.src)) || '';
   /* 封面（image）＋更多範例圖（images），去掉重複與空值 */
   const photosOf = (it) => [...new Set([it.image, ...clean(it.images).map(imgOf)].filter(Boolean))];
@@ -36,9 +44,36 @@
     $('shop-rules').innerHTML = liList(rules);
     $('rules').hidden = !rules.length;
 
+    /* 分組須知（付款、設計、公開規則…） */
+    const groups = clean(p.policies).filter((g) => g && (g.title || clean(g.items).length));
+    $('shop-policies').innerHTML = groups.map((g) => `
+      <div class="policy">
+        ${g.title ? `<h3 class="policy__title">${fmt(g.title)}</h3>` : ''}
+        <ul class="bullets">${clean(g.items).map((t) => `<li>${fmt(t)}</li>`).join('')}</ul>
+      </div>`).join('');
+
+    /* 授權表 */
+    const lic = p.license;
+    const cols = lic ? clean(lic.columns) : [];
+    const rows = lic ? clean(lic.rows).filter((r) => r && r.label) : [];
+    if (cols.length && rows.length) {
+      const notes = clean(lic.notes);
+      $('shop-license').innerHTML = `
+        <div class="policy">
+          ${lic.title ? `<h3 class="policy__title">${fmt(lic.title)}</h3>` : ''}
+          <div class="license-wrap" tabindex="0" role="region" aria-label="${esc(lic.title || '授權與使用範圍')}（可左右捲動）">
+            <table class="license">
+              <thead><tr><th scope="col"><span class="visually-hidden">項目</span></th>${cols.map((c) => `<th scope="col">${fmt(c)}</th>`).join('')}</tr></thead>
+              <tbody>${rows.map((r) => `<tr><th scope="row">${fmt(r.label)}</th>${cols.map((_, k) => `<td>${cell(clean(r.values)[k])}</td>`).join('')}</tr>`).join('')}</tbody>
+            </table>
+          </div>
+          ${notes.length ? `<ul class="bullets license-notes">${notes.map((t) => `<li>${fmt(t)}</li>`).join('')}</ul>` : ''}
+        </div>`;
+    }
+
     const other = $('shop-other');
     if (p.otherNote) {
-      other.innerHTML = `${icons.info}<span>${esc(p.otherNote)}</span>`;
+      other.innerHTML = `${icons.info}<span>${fmt(p.otherNote)}</span>`;
       other.hidden = false;
     }
 
@@ -83,8 +118,8 @@
             <div class="fact"><dt>價格</dt><dd>${esc(it.price || '請私訊詢問')}</dd></div>
             <div class="fact"><dt>交稿時間</dt><dd>${esc(it.delivery || '請私訊詢問')}</dd></div>
           </dl>
-          ${it.description ? `<p class="commission__desc">${esc(it.description)}</p>` : ''}
-          ${rules.length ? `<ul class="bullets">${rules.map((r) => `<li>${esc(r)}</li>`).join('')}</ul>` : ''}
+          ${it.description ? `<p class="commission__desc">${fmt(it.description)}</p>` : ''}
+          ${rules.length ? `<ul class="bullets">${rules.map((r) => `<li>${fmt(r)}</li>`).join('')}</ul>` : ''}
         </div>
       </article>`;
     }).join('');

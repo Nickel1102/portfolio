@@ -1227,3 +1227,43 @@ button { font: inherit; color: inherit; }
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ───────── 委託須知：分組、小字註記、授權表（2026-11） ───────── */
+.note-small { font-size: 0.82em; color: var(--ink-soft); }
+.policies { display: grid; gap: var(--space-8); margin-top: var(--space-8); }
+.policies:empty { display: none; }
+.policy { display: grid; gap: var(--space-3); }
+.policy__title {
+  font-size: var(--fs-md);
+  line-height: var(--lh-tight);
+  color: var(--heading);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--line);
+}
+.license-wrap { overflow-x: auto; overscroll-behavior-x: contain; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface); }
+.license-wrap:focus-visible { outline: 2px solid var(--mark); outline-offset: 2px; }
+.license { width: 100%; min-width: 640px; border-collapse: collapse; font-size: var(--fs-sm); line-height: 1.5; }
+.license th, .license td { padding: var(--space-2) var(--space-3); border-bottom: 1px solid color-mix(in oklab, var(--line), transparent 50%); text-align: center; vertical-align: middle; }
+.license thead th { color: var(--heading); font-weight: 700; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.license thead th .note-small { display: block; font-weight: 400; }
+.license tbody th { text-align: left; font-weight: 400; color: var(--ink); white-space: nowrap; }
+.license tbody tr:last-child > * { border-bottom: 0; }
+.license th:first-child { position: sticky; left: 0; background: var(--surface); z-index: 1; }
+.license td .note-small { display: block; }
+.lic-mark { font-family: var(--font-latin); font-size: 1.15em; }
+.lic-mark--yes { color: var(--heading); font-weight: 700; }
+.lic-mark--no { color: color-mix(in oklab, var(--ink-soft), var(--c-paper) 35%); }
+.license-notes { font-size: var(--fs-sm); color: var(--ink-soft); }
+
+/* 差分標示與燈箱切換 */
+.piece__btn { position: relative; }
+.piece__badge {
+  position: absolute; top: var(--space-2); left: var(--space-2); z-index: 1;
+  padding: 2px var(--space-2);
+  font-size: 12px; line-height: 1.5; letter-spacing: 0.04em; white-space: nowrap;
+  color: var(--dark-ink); background: var(--c-navy); border: 1px solid var(--c-paper);
+  border-radius: var(--radius-md);
+  pointer-events: none;
+}
+.lightbox__variants { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-4); }
+.lightbox__variants[hidden] { display: none; }

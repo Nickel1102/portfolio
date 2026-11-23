@@ -43,7 +43,8 @@
     "image": "images/260613.webp",
     "category": "illustration",
     "year": 2026,
-    "description": "給驢龍的贈圖"
+    "description": "給驢龍的贈圖",
+    "subcategory": "贈圖・換圖"
   },
   {
     "title": "傑特^^",
@@ -97,97 +98,113 @@
     "title": "頭貼委託",
     "image": "images/1-1.webp",
     "category": "commission",
-    "year": 2026
+    "year": 2026,
+    "subcategory": "頭貼"
   },
   {
     "title": "Q版委託",
     "image": "images/4-1.webp",
     "category": "commission",
-    "year": 2026
+    "year": 2026,
+    "subcategory": "Q版"
   },
   {
     "title": "Q版委託",
     "image": "images/5-0-1.webp",
     "category": "commission",
-    "year": 2026
+    "year": 2026,
+    "subcategory": "Q版"
   },
   {
     "title": "Q版委託",
     "image": "images/11-1.webp",
     "category": "commission",
-    "year": 2026
+    "year": 2026,
+    "subcategory": "Q版"
   },
   {
     "title": "Q版委託",
     "image": "images/14-1-1.webp",
     "category": "commission",
-    "year": 2026
+    "year": 2026,
+    "subcategory": "Q版"
   },
   {
     "title": "Q版委託",
     "image": "images/15-1.webp",
     "category": "commission",
-    "year": 2026
+    "year": 2026,
+    "subcategory": "Q版"
   },
   {
     "title": "Q版委託",
     "image": "images/16-1.webp",
     "category": "commission",
-    "year": 2026
+    "year": 2026,
+    "subcategory": "Q版"
   },
   {
     "title": "Q版委託",
     "image": "images/17-0-1.webp",
     "category": "commission",
-    "year": 2026
+    "year": 2026,
+    "subcategory": "Q版"
   },
   {
     "title": "Q版委託",
     "image": "images/18-1.webp",
     "category": "commission",
-    "year": 2026
+    "year": 2026,
+    "subcategory": "Q版"
   },
   {
     "title": "Q版委託",
     "image": "images/19.webp",
     "category": "commission",
-    "year": 2026
+    "year": 2026,
+    "subcategory": "Q版"
   },
   {
     "title": "Q版委託",
     "image": "images/20.webp",
     "category": "commission",
-    "year": 2026
+    "year": 2026,
+    "subcategory": "Q版"
   },
   {
     "title": "Q版委託",
     "image": "images/21-1.webp",
     "category": "commission",
-    "year": 2026
+    "year": 2026,
+    "subcategory": "Q版",
+    "variants": [
+      "images/22.webp"
+    ]
   },
   {
     "title": "Q版人設",
     "image": "images/25918-1.webp",
-    "category": "illustration",
+    "category": "chibi",
     "year": 2025
   },
   {
     "title": "Q版",
     "image": "images/25919.webp",
-    "category": "illustration",
+    "category": "chibi",
     "year": 2024
   },
   {
     "title": "Q版QQ",
     "image": "images/25921-2.webp",
-    "category": "illustration",
+    "category": "chibi",
     "year": 2025
   },
   {
     "title": "委託",
     "image": "images/雨天委浮水印.webp",
     "category": "commission",
-    "year": 2025
+    "year": 2025,
+    "subcategory": "插圖"
   },
   {
     "title": "難得的背景插",
@@ -199,25 +216,33 @@
     "title": "頭貼",
     "image": "images/260824-1.webp",
     "category": "illustration",
-    "year": 2026
+    "year": 2026,
+    "subcategory": "贈圖・換圖",
+    "description": "社團徵設定畫的無償，也是高彩背景頭貼的範例"
   },
   {
     "title": "頭貼",
     "image": "images/260824-2.webp",
     "category": "illustration",
-    "year": 2026
+    "year": 2026,
+    "subcategory": "贈圖・換圖",
+    "description": "社團徵設定畫的無償，也是高彩背景頭貼的範例"
   },
   {
     "title": "頭貼",
     "image": "images/260825-1-1.webp",
     "category": "illustration",
-    "year": 2026
+    "year": 2026,
+    "subcategory": "贈圖・換圖",
+    "description": "社團徵設定畫的無償，也是高彩背景頭貼的範例"
   },
   {
     "title": "頭貼",
     "image": "images/260825-2.webp",
     "category": "illustration",
-    "year": 2026
+    "year": 2026,
+    "subcategory": "贈圖・換圖",
+    "description": "社團徵設定畫的無償，也是高彩背景頭貼的範例"
   },
   {
     "title": "Roza",
@@ -226,5 +251,147 @@
     "subcategory": "DND",
     "year": 2026,
     "description": "DND孩，他讀斯翠海文"
+  },
+  {
+    "title": "Q版委託",
+    "image": "images/1-水印.webp",
+    "category": "commission",
+    "subcategory": "Q版",
+    "year": 2025
+  },
+  {
+    "title": "Q版委託",
+    "image": "images/2-水印.webp",
+    "category": "commission",
+    "subcategory": "Q版",
+    "year": 2025
+  },
+  {
+    "title": "Q版委託",
+    "image": "images/3水.webp",
+    "category": "commission",
+    "subcategory": "Q版",
+    "year": 2026
+  },
+  {
+    "title": "Q版委託",
+    "image": "images/9-1.webp",
+    "category": "commission",
+    "subcategory": "Q版",
+    "year": 2026
+  },
+  {
+    "title": "Q版委託",
+    "image": "images/10-1.webp",
+    "category": "commission",
+    "subcategory": "Q版",
+    "year": 2026
+  },
+  {
+    "title": "Q版委託",
+    "image": "images/12-1.webp",
+    "category": "commission",
+    "subcategory": "Q版",
+    "year": 2026
+  },
+  {
+    "title": "Q版委託",
+    "image": "images/13-1.webp",
+    "category": "commission",
+    "subcategory": "Q版",
+    "year": 2026
+  },
+  {
+    "title": "阿鎳獸設",
+    "image": "images/260920.webp",
+    "category": "setting",
+    "subcategory": "原創",
+    "year": 2026,
+    "description": "米克斯狗狗"
+  },
+  {
+    "title": "Q版委託",
+    "image": "images/6-1.webp",
+    "category": "commission",
+    "subcategory": "Q版",
+    "year": 2026
+  },
+  {
+    "title": "Q版委託",
+    "image": "images/7-1.webp",
+    "category": "commission",
+    "subcategory": "Q版",
+    "year": 2026
+  },
+  {
+    "title": "Q版委託",
+    "image": "images/8.webp",
+    "category": "commission",
+    "subcategory": "Q版",
+    "year": 2026
+  },
+  {
+    "title": "塗鴉",
+    "image": "images/261014.webp",
+    "category": "sketch",
+    "year": 2026,
+    "description": "送朋友的塗鴉"
+  },
+  {
+    "title": "全景練習",
+    "image": "images/261017.webp",
+    "category": "illustration",
+    "subcategory": "原創",
+    "year": 2026,
+    "description": "自己練習的全景插畫"
+  },
+  {
+    "title": "插圖委託",
+    "image": "images/c016.webp",
+    "category": "commission",
+    "subcategory": "插圖",
+    "year": 2026
+  },
+  {
+    "title": "Q版委託",
+    "image": "images/c018.webp",
+    "category": "commission",
+    "subcategory": "Q版",
+    "year": 2026
+  },
+  {
+    "title": "設定圖委託",
+    "image": "images/c018-1.webp",
+    "category": "commission",
+    "subcategory": "設定圖",
+    "year": 2026
+  },
+  {
+    "title": "交換繪",
+    "image": "images/20261105.webp",
+    "category": "illustration",
+    "subcategory": "贈圖・換圖",
+    "year": 2026
+  },
+  {
+    "title": "塗鴉",
+    "image": "images/20261117_2.webp",
+    "category": "sketch",
+    "year": 2026
+  },
+  {
+    "title": "抽獎成品",
+    "image": "images/20261118.webp",
+    "category": "illustration",
+    "subcategory": "贈圖・換圖",
+    "year": 2026,
+    "description": "Threads 無償抽獎"
+  },
+  {
+    "title": "頭貼委託",
+    "image": "images/20261118_2_3.webp",
+    "category": "commission",
+    "subcategory": "頭貼",
+    "year": 2026
   }
 ]
