@@ -221,11 +221,15 @@ content:
             - value: sketch
               label: 速寫
       - name: subcategory
-        label: 子分類（自由填寫，例：原創、同人；同名會歸在一起，可留空）
+        label: 子分類（同名會歸在一起，可留空｜委託成品：Q版、頭貼、插圖、設定圖｜插畫：原創、COJ、DND、Artfight、贈圖・換圖｜設定：原創、COJ、DND）
         type: string
       - name: year
         label: 年份
         type: number
+      - name: variants
+        label: 差分圖（可留空；有放的話卡片左上角會出現「差分」標示，點開可切換）
+        type: image
+        list: true
       - name: description
         label: 作品說明（可留空）
         type: text
@@ -321,9 +325,48 @@ content:
         label: 接受／不接受的題材
         type: text
       - name: rules
-        label: 委託須知
+        label: 委託須知（用 ((文字)) 包起來會顯示成小字）
         type: string
         list: true
+      - name: policies
+        label: 分組須知（付款、設計、公開規則等）
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: 標題
+            type: string
+          - name: items
+            label: 條列
+            type: string
+            list: true
+      - name: license
+        label: 授權表
+        type: object
+        fields:
+          - name: title
+            label: 標題
+            type: string
+          - name: columns
+            label: 欄位（例：非商用 ×1）
+            type: string
+            list: true
+          - name: rows
+            label: 每一列（數值依欄位順序填，✓ 可、✗ 不可）
+            type: object
+            list: true
+            fields:
+              - name: label
+                label: 項目
+                type: string
+              - name: values
+                label: 各欄內容
+                type: string
+                list: true
+          - name: notes
+            label: 表格下方註記
+            type: string
+            list: true
       - name: otherNote
         label: 其他項目提示
         type: string
