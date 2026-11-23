@@ -1267,3 +1267,18 @@ button { font: inherit; color: inherit; }
 }
 .lightbox__variants { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-4); }
 .lightbox__variants[hidden] { display: none; }
+
+/* 語言切換鈕（中／EN） */
+.lang-item { display: flex; align-items: center; margin-left: var(--space-2); padding-left: var(--space-2); border-left: 1px solid var(--line); }
+.lang-toggle {
+  display: flex; align-items: center; min-height: 44px; padding-inline: var(--space-3);
+  font: inherit; font-family: var(--font-latin); font-size: var(--fs-base); letter-spacing: 0.04em; white-space: nowrap;
+  color: var(--ink); background: none; border: 0; cursor: pointer;
+}
+.lang-toggle:lang(zh-Hant-TW) { font-family: var(--font-body); }
+@media (hover: hover) { .lang-toggle:hover { color: var(--heading); } .lang-toggle:hover > .marker::after { transform: scaleX(1); } }
+@media (max-width: 480px) { .lang-item { margin-left: 0; padding-left: 0; } .lang-toggle { padding-inline: var(--space-2); } }
+@media (max-width: 400px) {
+  .site-nav a, .lang-toggle { padding-inline: 6px; }
+  .site-nav a, .lang-toggle { font-size: 15px; }
+}

@@ -4,7 +4,7 @@
    ============================================================= */
 (() => {
   'use strict';
-  const { esc, loadJSON, errorHTML } = window.Site;
+  const { esc, loadJSON, errorHTML, T, isEn } = window.Site;
   const $ = (id) => document.getElementById(id);
   const root = $('piggy');
   if (!root) return;
@@ -24,19 +24,21 @@
     const pct = goal > 0 && saved >= goal ? 100 : Math.floor(ratio * 100);
     const left = Math.max(goal - saved, 0);
 
-    $("piggy-name").textContent = d.title || '存錢筒';
+    $("piggy-name").textContent = d.title || T('存錢筒');
     $('piggy-saved').textContent = money(saved);
     $('piggy-goal').textContent = goal > 0 ? `/ ${money(goal)}` : '';
     $('piggy-pct').textContent = `${pct}%`;
     $('piggy-bar').style.setProperty('--p', ratio);
     $('piggy-bar').setAttribute('aria-valuenow', String(pct));
     $('piggy-meta').textContent = goal <= 0 ? ''
-      : saved >= goal ? '目標達成！謝謝大家 🎉'
-      : saved <= 0 ? '還沒開始存，等第一筆入帳～'
-      : `還差 ${money(left)}`;
+      : saved >= goal ? T('目標達成！謝謝大家 🎉')
+      : saved <= 0 ? T('還沒開始存，等第一筆入帳～')
+      : T('還差 {m}', { m: money(left) });
     $('piggy-note').textContent = d.note || '';
     $('piggy-note').hidden = !d.note;
-    $('piggy-art').setAttribute('aria-label', `存錢筒，已存 ${money(saved)}${goal > 0 ? `，目標 ${money(goal)}，完成 ${pct}%` : ''}`);
+    $('piggy-art').setAttribute('aria-label', isEn
+      ? `Savings jar: ${money(saved)} saved${goal > 0 ? ` of ${money(goal)}, ${pct}% done` : ''}`
+      : `存錢筒，已存 ${money(saved)}${goal > 0 ? `，目標 ${money(goal)}，完成 ${pct}%` : ''}`);
 
     const fold = $('piggy-log');
     fold.hidden = !entries.length;
@@ -47,7 +49,7 @@
         <span class="piggy-log__amt${e.amount < 0 ? ' is-out' : ''}">${e.amount > 0 ? '+' : '−'}${Math.abs(e.amount).toLocaleString('en-US')}</span>
       </li>`;
     $('piggy-log-list').innerHTML = entries.map(row).join('');
-    $('piggy-log-count').textContent = `存入紀錄 (${entries.length})`;
+    $('piggy-log-count').textContent = T('存入紀錄 ({n})', { n: entries.length });
 
     root.setAttribute('aria-busy', 'false');
     // 下一個畫面才設定水位，才有注水動畫

@@ -3,7 +3,7 @@
    ============================================================= */
 (() => {
   'use strict';
-  const { esc, asList, src, loadJSON, errorHTML, icons, lightbox } = window.Site;
+  const { esc, asList, src, loadJSON, errorHTML, icons, lightbox, T } = window.Site;
   const $ = (id) => document.getElementById(id);
   const PATH = 'content/about.json';
 
@@ -51,27 +51,27 @@
       panel.innerHTML = `
         <div class="char">
           ${n ? `
-          <div class="carousel" aria-roledescription="輪播" aria-label="${label} 設定圖">
+          <div class="carousel" aria-roledescription="${T('輪播')}" aria-label="${T('{label} 設定圖', { label })}">
             <div class="char__stage">
-              <div class="carousel__track" tabindex="0" aria-label="${label} 設定圖，可用左右方向鍵切換">
+              <div class="carousel__track" tabindex="0" aria-label="${T('{label} 設定圖，可用左右方向鍵切換', { label })}">
                 ${c.images.map((im, k) => `
-                <div class="carousel__slide" role="group" aria-roledescription="投影片" aria-label="第 ${k + 1} 張，共 ${n} 張">
-                  <button class="carousel__img" type="button" data-k="${k}" aria-label="放大檢視：${label} 第 ${k + 1} 張">
-                    <img src="${esc(src(im))}" alt="${label} 設定圖 ${k + 1}" loading="${k ? 'lazy' : 'eager'}" decoding="async">
+                <div class="carousel__slide" role="group" aria-roledescription="${T('投影片')}" aria-label="${T('第 {k} 張，共 {n} 張', { k: k + 1, n })}">
+                  <button class="carousel__img" type="button" data-k="${k}" aria-label="${T('放大檢視：{label} 第 {k} 張', { label, k: k + 1 })}">
+                    <img src="${esc(src(im))}" alt="${T('{label} 設定圖 {k}', { label, k: k + 1 })}" loading="${k ? 'lazy' : 'eager'}" decoding="async">
                   </button>
                 </div>`).join('')}
               </div>
             </div>
             ${n > 1 ? `
             <div class="carousel__controls">
-              <button class="icon-btn" type="button" data-dir="-1" aria-label="上一張">${icons.prev}</button>
+              <button class="icon-btn" type="button" data-dir="-1" aria-label="${T('上一張')}">${icons.prev}</button>
               <div class="carousel__dots">
-                ${c.images.map((_, k) => `<button class="carousel__dot" type="button" data-go="${k}" aria-label="第 ${k + 1} 張"${k ? '' : ' aria-current="true"'}></button>`).join('')}
+                ${c.images.map((_, k) => `<button class="carousel__dot" type="button" data-go="${k}" aria-label="${T('第 {k} 張', { k: k + 1 })}"${k ? '' : ' aria-current="true"'}></button>`).join('')}
               </div>
               <span class="carousel__count" aria-live="polite">1 / ${n}</span>
-              <button class="icon-btn" type="button" data-dir="1" aria-label="下一張">${icons.next}</button>
+              <button class="icon-btn" type="button" data-dir="1" aria-label="${T('下一張')}">${icons.next}</button>
             </div>` : ''}
-          </div>` : '<p class="state">這個角色的設定圖還在準備中。</p>'}
+          </div>` : `<p class="state">${T('這個角色的設定圖還在準備中。')}</p>`}
           <div class="char__info">
             ${c.type ? `<span class="folio">${esc(c.type)}</span>` : ''}
             <h3 class="char__name">${esc(c.name || c.type)}</h3>
@@ -120,7 +120,7 @@
           const items = c.images.map((im, k) => ({
             image: im,
             title: c.name || c.type,
-            meta: `${c.type ? `${c.type} · ` : ''}設定圖 ${k + 1} / ${n}`,
+            meta: `${c.type ? `${c.type} · ` : ''}${T('設定圖 {k} / {n}', { k: k + 1, n })}`,
             text: k === 0 ? c.description : '',
           }));
           lightbox.open(items, Number(img.dataset.k), img);
@@ -165,7 +165,7 @@
     $('about-links').innerHTML = links.map((l) => `
       <li><a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">
         <span class="marker">${esc(l.label || l.url)}</span>${icons.arrowOut}
-        <span class="visually-hidden">（在新分頁開啟）</span>
+        <span class="visually-hidden">${T('（在新分頁開啟）')}</span>
       </a></li>`).join('');
     hideIfEmpty($('about-links-wrap'), links);
 
@@ -198,18 +198,18 @@
     /* 有坑的作品：每個分類一個下拉選單 */
     const isLight = (x) => x && (x.light === true || x.light === 'true');
     const groupsOfWorks = clean(a.works)
-      .map((g) => ({ category: g.category || '其他', items: clean(g.items).map((x) => (typeof x === 'string' ? { name: x } : x)).filter((x) => x.name) }))
+      .map((g) => ({ category: g.category || T('其他'), items: clean(g.items).map((x) => (typeof x === 'string' ? { name: x } : x)).filter((x) => x.name) }))
       .filter((g) => g.items.length);
     const fandoms = groupsOfWorks.flatMap((g) => g.items);
     $('fandom-list').innerHTML = groupsOfWorks.map((g) => `
       <details class="fold works-fold">
         <summary>
           <span class="works-fold__title"><span class="marker">${esc(g.category)}</span></span>
-          <span class="works-fold__count">${g.items.length} 部</span>
+          <span class="works-fold__count">${T('{n} 部', { n: g.items.length })}</span>
           ${icons.plus}
         </summary>
         <div class="fold__body works-fold__body">
-          <ul class="fandom-list">${g.items.map((f) => `<li class="tag${isLight(f) ? ' tag--light' : ''}"><span>${esc(f.name)}</span>${isLight(f) ? '<small class="tag__note">淺坑</small>' : ''}</li>`).join('')}</ul>
+          <ul class="fandom-list">${g.items.map((f) => `<li class="tag${isLight(f) ? ' tag--light' : ''}"><span>${esc(f.name)}</span>${isLight(f) ? `<small class="tag__note">${T('淺坑')}</small>` : ''}</li>`).join('')}</ul>
         </div>
       </details>`).join('');
     const fNote = $('fandom-note');
@@ -264,6 +264,6 @@
   /* 名字載入後補上頭像的替代文字 */
   window.Site.site.then((s) => {
     const avatar = document.querySelector('[data-bind-src="avatar"]');
-    if (avatar && s.name) avatar.alt = `${s.name} 的頭像`;
+    if (avatar && s.name) avatar.alt = T('{name} 的頭像', { name: window.Site.isEn && s.nameEn ? s.nameEn : s.name });
   }).catch(() => {});
 })();

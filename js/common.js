@@ -10,14 +10,160 @@ window.Site = (() => {
   /* 後台若寫入以 / 開頭的路徑，轉成相對路徑，確保在 github.io/repo/ 底下也讀得到 */
   const src = (p) => (p ? String(p).replace(/^\/(?!\/)/, '') : '');
 
+  /* 介面文字的英文對照：key 是中文原文，{x} 是變數 */
+  const DICT = {
+    // 頁首、頁尾、共用
+    '跳到主要內容': 'Skip to main content',
+    '主選單': 'Main menu',
+    '關於我': 'About',
+    '藝廊': 'Gallery',
+    '委託': 'Commissions',
+    '找不到這一頁': 'Page not found',
+    '這個網站需要開啟 JavaScript 才能顯示內容。': 'This site needs JavaScript to show its content.',
+    '找到我': 'Find me',
+    '回到頁首 ↑': 'Back to top ↑',
+    '正在載入…': 'Loading…',
+    '阿鎳／Nickel 的自介': 'About Nickel (阿鎳)',
+    '阿鎳／Nickel 的作品：插畫、設定、TRPG 素材與委託成品。': "Nickel's artwork: illustrations, character sheets, TRPG assets and commissioned pieces.",
+    '阿鎳／Nickel 的委託資訊：開放項目、價格、須知與排單表。': "Nickel's commission info: open types, prices, terms and queue.",
+    '網址可能打錯了，或是這頁已經搬走。': 'The link may be mistyped, or this page has moved.',
+    '回到首頁': 'Back to home',
+    '上一張': 'Previous',
+    '下一張': 'Next',
+    '關閉': 'Close',
+    '作品': 'Artwork',
+    '未命名作品': 'Untitled',
+    '切換差分': 'Switch variants',
+    '原圖': 'Original',
+    '差分 {k}': 'Variant {k}',
+    '連結': 'Link',
+    '（在新分頁開啟）': ' (opens in a new tab)',
+    '社群連結整理中。': 'Social links coming soon.',
+    '{name} 的頭像': "{name}'s avatar",
+    // 關於我
+    '個人名片': 'Profile card',
+    '頭像': 'Avatar',
+    '興趣標籤': 'Interest tags',
+    '我的連結': 'My links',
+    '經歷': 'Highlights',
+    '正在載入自我介紹…': 'Loading introduction…',
+    '認識我': 'Quick facts',
+    '我的角色': 'My characters',
+    '左右滑可以看更多張。': 'Swipe left or right to see more.',
+    '角色': 'Characters',
+    '有坑的作品與音樂': 'Fandoms & music',
+    '有坑的作品': 'Fandoms',
+    '音樂': 'Music',
+    '興趣': 'Interests',
+    '互動指南': 'Interaction guide',
+    '雷點': 'Dislikes',
+    '輪播': 'carousel',
+    '投影片': 'slide',
+    '{label} 設定圖': '{label} reference images',
+    '{label} 設定圖，可用左右方向鍵切換': '{label} reference images, use the arrow keys to browse',
+    '第 {k} 張，共 {n} 張': '{k} of {n}',
+    '第 {k} 張': 'Image {k}',
+    '放大檢視：{label} 第 {k} 張': 'View larger: {label}, image {k}',
+    '{label} 設定圖 {k}': '{label} reference {k}',
+    '設定圖 {k} / {n}': 'Reference {k} / {n}',
+    '這個角色的設定圖還在準備中。': 'Reference images for this character are coming soon.',
+    '其他': 'Other',
+    '{n} 部': '{n}',
+    '淺坑': 'casual',
+    // 藝廊
+    '原創、設定和委託過的圖都放這裡。': 'Original art, character sheets and commissioned pieces, all in one place.',
+    '作品主分類': 'Categories',
+    '子分類': 'Subcategories',
+    '看更多作品': 'Show more',
+    '全部': 'All',
+    '插畫': 'Illustrations',
+    '設定': 'Character sheets',
+    'TRPG 素材': 'TRPG assets',
+    '委託成品': 'Commissioned',
+    'Q版': 'Chibi',
+    '速寫': 'Sketches',
+    '原創': 'Original',
+    '贈圖・換圖': 'Gifts & art trades',
+    '頭貼': 'Headshot',
+    '插圖': 'Illustration',
+    '設定圖': 'Ref sheet',
+    '{n} 件': '{n} pieces',
+    '共 {n} 件': '{n} pieces',
+    '放大檢視：{title}，{meta}': 'View larger: {title}, {meta}',
+    '，有 {n} 張差分': ', {n} variant(s)',
+    '這個分類還沒放圖。': 'Nothing here yet.',
+    '圖還在整理，之後會慢慢放上來。': 'Artwork coming soon.',
+    '看更多作品（還有 {n} 件）': 'Show more ({n} left)',
+    // 委託
+    '存錢筒': 'Savings jar',
+    '存錢進度': 'Savings progress',
+    '存入紀錄': 'Deposit log',
+    '存入紀錄 ({n})': 'Deposit log ({n})',
+    '目標達成！謝謝大家 🎉': 'Goal reached! Thank you all 🎉',
+    '還沒開始存，等第一筆入帳～': 'Nothing saved yet, waiting for the first deposit~',
+    '還差 {m}': '{m} to go',
+    '委託狀態': 'Commission status',
+    '目前開放項目': 'Types open now',
+    '查看排單表': 'View queue',
+    '看委託項目': 'See commission types',
+    '委託須知': 'Commission terms',
+    '下單即表示同意以下規範（點開閱讀）': 'Commissioning me means you agree to the terms below (click to read)',
+    '委託項目': 'Commission types',
+    '售後服務': 'Aftercare',
+    '授權與使用範圍': 'License & usage',
+    '（可左右捲動）': ' (scrollable)',
+    '項目': 'Item',
+    '可': 'Allowed',
+    '不可': 'Not allowed',
+    '開放中': 'Open',
+    '已關閉': 'Closed',
+    '價格': 'Price',
+    '交稿時間': 'Turnaround',
+    '請私訊詢問': 'Ask via DM',
+    '放大範例圖：{name}': 'View samples: {name}',
+    '，共 {n} 張': ', {n} images',
+    '{name} 範例圖': '{name} sample',
+    '共 {n} 張': '{n} images',
+    '{name} 範例 {k}': '{name} sample {k}',
+    '{name} 範例': '{name} sample',
+    '委託項目整理中，歡迎先透過社群聯繫。': 'Commission types coming soon. Feel free to reach out on social media.',
+  };
+  /* 語言：網址加 ?lang=en 或 ?lang=zh 可直接指定；切換過會記住；沒選過時依瀏覽器語言 */
+  const LANG = (() => {
+    let q = null;
+    try { q = new URLSearchParams(location.search).get('lang'); } catch (e) { /* 舊瀏覽器 */ }
+    if (q === 'en' || q === 'zh') { try { localStorage.setItem('lang', q); } catch (e) { /* 無痕模式 */ } return q; }
+    try { const s = localStorage.getItem('lang'); if (s === 'en' || s === 'zh') return s; } catch (e) { /* 無痕模式 */ }
+    return /^zh/i.test(navigator.language || '') ? 'zh' : 'en';
+  })();
+  const isEn = LANG === 'en';
+  document.documentElement.lang = isEn ? 'en' : 'zh-Hant-TW';
+  /* T('中文', {變數})：英文模式查對照表，查不到就顯示原文 */
+  const T = (s, vars) => {
+    let out = isEn && Object.prototype.hasOwnProperty.call(DICT, s) ? DICT[s] : s;
+    if (vars) out = out.replace(/\{(\w+)\}/g, (m, k) => (vars[k] !== undefined ? vars[k] : m));
+    return out;
+  };
+  /* 內容：英文模式下，有填 xxx_en 的欄位就用它取代 xxx（沒填就維持中文） */
+  const filled = (v) => v !== undefined && v !== null && v !== '' && !(Array.isArray(v) && !v.length);
+  const localize = (d) => {
+    if (Array.isArray(d)) return d.map(localize);
+    if (!d || typeof d !== 'object') return d;
+    const o = {};
+    Object.keys(d).forEach((k) => { o[k] = localize(d[k]); });
+    Object.keys(d).forEach((k) => { if (k.endsWith('_en') && filled(d[k])) o[k.slice(0, -3)] = o[k]; });
+    return o;
+  };
+
   const loadJSON = (path) =>
     fetch(path, { cache: 'no-cache' }).then((r) => {
       if (!r.ok) throw new Error(`${path} (${r.status})`);
       return r.json();
-    });
+    }).then((d) => (isEn ? localize(d) : d));
 
-  const errorHTML = (path) =>
-    `讀不到 <code>${esc(path)}</code>。如果你是直接雙擊開啟網頁，瀏覽器會擋下資料讀取——請部署到 GitHub Pages，或依 README 的「本機預覽」開啟。`;
+  const errorHTML = (path) => (isEn
+    ? `Couldn't load <code>${esc(path)}</code>. If you opened the page by double-clicking the file, the browser blocks data loading. Deploy to GitHub Pages or follow “Local preview” in the README.`
+    : `讀不到 <code>${esc(path)}</code>。如果你是直接雙擊開啟網頁，瀏覽器會擋下資料讀取——請部署到 GitHub Pages，或依 README 的「本機預覽」開啟。`);
 
   const icons = {
     arrowOut: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>',
@@ -42,15 +188,15 @@ window.Site = (() => {
         <div class="lightbox__info">
           <div class="lightbox__top">
             <span class="lightbox__counter"></span>
-            <button class="icon-btn" type="button" data-lb="close" aria-label="關閉">${icons.close}</button>
+            <button class="icon-btn" type="button" data-lb="close" aria-label="${T('關閉')}">${icons.close}</button>
           </div>
           <h2 class="lightbox__title" id="lb-title"></h2>
           <p class="lightbox__meta"></p>
-          <div class="lightbox__variants" role="group" aria-label="切換差分" hidden></div>
+          <div class="lightbox__variants" role="group" aria-label="${T('切換差分')}" hidden></div>
           <p class="lightbox__desc"></p>
           <div class="lightbox__nav">
-            <button class="btn btn--ghost" type="button" data-lb="prev">${icons.prev}上一張</button>
-            <button class="btn btn--ghost" type="button" data-lb="next">下一張${icons.next}</button>
+            <button class="btn btn--ghost" type="button" data-lb="prev">${icons.prev}${T('上一張')}</button>
+            <button class="btn btn--ghost" type="button" data-lb="next">${T('下一張')}${icons.next}</button>
           </div>
         </div>
       </div>`;
@@ -69,8 +215,8 @@ window.Site = (() => {
       const item = state.list[state.index];
       img.classList.add('is-loading');
       img.src = src(item.image);
-      img.alt = item.title || '作品';
-      els.title.textContent = item.title || '未命名作品';
+      img.alt = item.title || T('作品');
+      els.title.textContent = item.title || T('未命名作品');
       els.meta.textContent = item.meta || '';
       els.meta.hidden = !item.meta;
       els.desc.textContent = item.text || '';
@@ -79,7 +225,7 @@ window.Site = (() => {
       const vars = (item.variants || []).filter(Boolean);
       els.variants.hidden = vars.length < 2;
       els.variants.innerHTML = vars.length < 2 ? '' : vars.map((v, k) =>
-        `<button class="chip" type="button" data-variant="${k}" aria-pressed="${k === 0}">${k === 0 ? '原圖' : `差分 ${k}`}</button>`).join('');
+        `<button class="chip" type="button" data-variant="${k}" aria-pressed="${k === 0}">${k === 0 ? T('原圖') : T('差分 {k}', { k })}</button>`).join('');
       els.counter.textContent = `${state.index + 1} / ${n}`;
       els.prev.hidden = n < 2;
       els.next.hidden = n < 2;
@@ -92,7 +238,7 @@ window.Site = (() => {
       const k = Number(b.dataset.variant);
       img.classList.add('is-loading');
       img.src = src(item.variants[k]);
-      img.alt = `${item.title || '作品'}${k ? `（差分 ${k}）` : ''}`;
+      img.alt = `${item.title || T('作品')}${k ? ` (${T('差分 {k}', { k })})` : ''}`;
       els.variants.querySelectorAll('[data-variant]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
     });
     els.prev.addEventListener('click', () => show(state.index - 1));
@@ -129,6 +275,10 @@ window.Site = (() => {
 
   /* ── 名字、頭像、社群、頁尾 ── */
   function renderSite(site) {
+    if (isEn && site.nameEn) {
+      site = { ...site, name: site.nameEn, nameEn: '' };
+      document.querySelectorAll('[data-bind="nameEn"]').forEach((el) => { el.hidden = true; });
+    }
     document.querySelectorAll('[data-bind]').forEach((el) => {
       const value = site[el.dataset.bind];
       if (value) el.textContent = value;
@@ -137,10 +287,10 @@ window.Site = (() => {
       const value = site[el.dataset.bindSrc];
       if (value) el.src = src(value);
     });
-    const page = document.body.dataset.pageTitle;
+    const page = T(document.body.dataset.pageTitle || '');
     if (site.name) {
       const who = site.nameEn ? `${site.name} ${site.nameEn}` : site.name;
-      document.title = page ? `${who}｜${page}` : who;
+      document.title = page ? `${who}${isEn ? ' | ' : '｜'}${page}` : who;
     }
 
     const list = document.getElementById('social-list');
@@ -151,14 +301,14 @@ window.Site = (() => {
         <li>
           <a class="social" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">
             <span class="social__text">
-              <span class="social__name">${esc(s.platform || '連結')}</span>
+              <span class="social__name">${esc(s.platform || T('連結'))}</span>
               ${s.handle ? `<span class="social__handle od-truncate">${esc(s.handle)}</span>` : ''}
             </span>
             <span class="social__arrow">${icons.arrowOut}</span>
-            <span class="visually-hidden">（在新分頁開啟）</span>
+            <span class="visually-hidden">${T('（在新分頁開啟）')}</span>
           </a>
         </li>`).join('')
-      : '<li class="state">社群連結整理中。</li>';
+      : `<li class="state">${T('社群連結整理中。')}</li>`;
   }
 
   /* 回到頁首：頁首選單是 sticky，用 #top 錨點不會捲動，所以改用 scrollTo */
@@ -181,5 +331,46 @@ window.Site = (() => {
     if (list) list.innerHTML = `<li class="state state--error">${errorHTML('content/site.json')}</li>`;
   });
 
-  return { esc, asList, src, loadJSON, errorHTML, icons, lightbox, site };
+  /* ── 英文模式：把 HTML 裡寫死的中文換成英文 ── */
+  function translateStatic() {
+    if (!isEn) return;
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+      acceptNode: (n) => (n.parentElement && n.parentElement.closest('script, style, svg text') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT),
+    });
+    const nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach((n) => {
+      const t = n.nodeValue.trim();
+      if (t && DICT[t] !== undefined) n.nodeValue = n.nodeValue.replace(t, DICT[t]);
+    });
+    document.querySelectorAll('[aria-label], [alt], [title]').forEach((el) => {
+      ['aria-label', 'alt', 'title'].forEach((a) => {
+        const v = el.getAttribute(a);
+        if (v && DICT[v] !== undefined) el.setAttribute(a, DICT[v]);
+      });
+    });
+    const desc = document.querySelector('meta[name="description"]');
+    if (desc && DICT[desc.content] !== undefined) desc.content = DICT[desc.content];
+  }
+
+  /* ── 頁首的「中／EN」切換鈕 ── */
+  function addLangToggle() {
+    const nav = document.querySelector('.site-nav__list');
+    if (!nav) return;
+    const li = document.createElement('li');
+    li.className = 'lang-item';
+    li.innerHTML = `<button class="lang-toggle" type="button" lang="${isEn ? 'zh-Hant-TW' : 'en'}" aria-label="${isEn ? '切換成中文' : 'Switch to English'}"><span class="marker">${isEn ? '中文' : 'EN'}</span></button>`;
+    li.querySelector('button').addEventListener('click', () => {
+      const next = isEn ? 'zh' : 'en';
+      try { localStorage.setItem('lang', next); } catch (e) { /* 無痕模式 */ }
+      const url = new URL(location.href);
+      url.searchParams.set('lang', next);
+      location.href = url.toString();
+    });
+    nav.appendChild(li);
+  }
+  translateStatic();
+  addLangToggle();
+
+  return { esc, asList, src, loadJSON, errorHTML, icons, lightbox, site, T, isEn, lang: LANG };
 })();

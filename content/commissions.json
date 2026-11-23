@@ -1,9 +1,12 @@
 [
   {
     "name": "Q版",
+    "name_en": "Chibi",
     "open": true,
     "price": "300",
+    "price_en": "NT$300",
     "delivery": "3~10日",
+    "delivery_en": "3–10 days",
     "image": "images/17-0-1.webp",
     "images": [
       "images/5-0-1.webp",
@@ -12,48 +15,74 @@
       "images/14-1-1.webp"
     ],
     "description": "就是Q版，複雜設會進行簡化，\n一律提供透明檔",
+    "description_en": "Chibi style. Complex designs will be simplified\nA transparent PNG is always included",
     "rules": [
       "加餐具/衣服+50",
       "背景可以換色",
       "商用、買斷依授權規範計算"
+    ],
+    "rules_en": [
+      "Utensils / clothing: +NT$50",
+      "Background color can be changed",
+      "Commercial use and buyouts follow the license terms"
     ]
   },
   {
     "name": "一般委託",
+    "name_en": "General commission",
     "open": true,
     "price": "浮動 (詳情看圖)",
+    "price_en": "Varies (see image)",
     "delivery": "3~10日",
+    "delivery_en": "3–10 days",
     "image": "images/6.webp",
     "images": [
       "images/10.webp"
     ],
     "description": "各種插圖委託都算在這裡",
+    "description_en": "Any kind of illustration commission goes here",
     "rules": [
       "只有底色價格為1/2"
+    ],
+    "rules_en": [
+      "Flat colors only: half price"
     ]
   },
   {
     "name": "高彩背景頭貼",
+    "name_en": "Vivid background headshot",
     "open": true,
     "price": "400",
+    "price_en": "NT$400",
     "delivery": "3~10日",
+    "delivery_en": "3–10 days",
     "image": "images/7.webp",
-    "description": "可以指定線稿和背景的顏色"
+    "description": "可以指定線稿和背景的顏色",
+    "description_en": "You can choose the lineart and background colors"
   },
   {
     "name": "獸設設定圖",
+    "name_en": "Fursona ref sheet",
     "open": true,
     "price": "1500",
+    "price_en": "NT$1,500",
     "delivery": "7~14日",
+    "delivery_en": "7–14 days",
     "image": "images/c018-1.webp",
     "images": [
       "images/9.webp"
     ],
     "description": "含正面、背面全身，加一張近照\n沒有參考圖可加購設計，加購設計的話會依方向確認的時間延長",
+    "description_en": "Front and back full body, plus one close-up\nNo reference? Add the design option. Turnaround gets longer depending on how long the design approval takes",
     "rules": [
       "純文字設計 +600／+800／+1,000 起，詳見委託須知",
       "不含服裝設計",
       "商用、買斷依授權規範計算"
+    ],
+    "rules_en": [
+      "Text-only design: +NT$600 / +NT$800 / from +NT$1,000, see Commission terms",
+      "Outfit design not included",
+      "Commercial use and buyouts follow the license terms"
     ]
   }
 ]

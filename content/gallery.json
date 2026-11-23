@@ -1,6 +1,7 @@
 [
   {
     "title": "NiCE 2 認親卡",
+    "title_en": "NiCE 2 OC card",
     "image": "images/nice.webp",
     "category": "illustration",
     "subcategory": "原創",
@@ -8,11 +9,13 @@
   },
   {
     "title": "發財車車",
+    "title_en": "Little pickup truck",
     "image": "images/260720.webp",
     "category": "illustration",
     "subcategory": "COJ",
     "year": 2026,
-    "description": "跟夜鷺的圖換圖"
+    "description": "跟夜鷺的圖換圖",
+    "description_en": "Art trade with 夜鷺"
   },
   {
     "title": "FIRE",
@@ -20,7 +23,8 @@
     "category": "illustration",
     "subcategory": "Artfight",
     "year": 2026,
-    "description": "AF反擊\n角色作者: unusualdeity"
+    "description": "AF反擊\n角色作者: unusualdeity",
+    "description_en": "Artfight revenge\nCharacter by: unusualdeity"
   },
   {
     "title": " Yeehaw！",
@@ -28,7 +32,8 @@
     "category": "illustration",
     "subcategory": "Artfight",
     "year": 2026,
-    "description": "AF攻擊\n角色作者: Renznothere"
+    "description": "AF攻擊\n角色作者: Renznothere",
+    "description_en": "Artfight attack\nCharacter by: Renznothere"
   },
   {
     "title": ":D",
@@ -36,14 +41,17 @@
     "category": "illustration",
     "subcategory": "Artfight",
     "year": 2025,
-    "description": "AF反擊\n角色作者: FalseNeutral"
+    "description": "AF反擊\n角色作者: FalseNeutral",
+    "description_en": "Artfight revenge\nCharacter by: FalseNeutral"
   },
   {
     "title": "驢龍本體",
+    "title_en": "驢龍 in person",
     "image": "images/260613.webp",
     "category": "illustration",
     "year": 2026,
     "description": "給驢龍的贈圖",
+    "description_en": "Gift art for 驢龍",
     "subcategory": "贈圖・換圖"
   },
   {
@@ -52,15 +60,18 @@
     "category": "setting",
     "subcategory": "COJ",
     "year": 2025,
-    "description": "傑特是我的COJ VOID孩，嘻嘻仿生人HO4"
+    "description": "傑特是我的COJ VOID孩，嘻嘻仿生人HO4",
+    "description_en": "傑特 is my CoJ VOID character, an android HO4 hehe"
   },
   {
     "title": "傑特戰鬥",
+    "title_en": "傑特, battle pose",
     "image": "images/傑特戰鬥.webp",
     "category": "setting",
     "subcategory": "COJ",
     "year": 2025,
-    "description": "傑特戰鬥立繪"
+    "description": "傑特戰鬥立繪",
+    "description_en": "傑特's battle illustration"
   },
   {
     "title": "VOID  Pony",
@@ -68,7 +79,8 @@
     "category": "illustration",
     "subcategory": "COJ",
     "year": 2025,
-    "description": "VOID的4HO都變成小馬了!"
+    "description": "VOID的4HO都變成小馬了!",
+    "description_en": "All four VOID HOs turned into ponies!"
   },
   {
     "title": "凌",
@@ -76,7 +88,8 @@
     "category": "setting",
     "subcategory": "COJ",
     "year": 2026,
-    "description": "四季配送HO4，凌"
+    "description": "四季配送HO4，凌",
+    "description_en": "凌, HO4 of 四季配送"
   },
   {
     "title": "東雲  蒼",
@@ -84,7 +97,8 @@
     "category": "setting",
     "subcategory": "COJ",
     "year": 2026,
-    "description": "贖罪郵局的HO1，東雲 蒼"
+    "description": "贖罪郵局的HO1，東雲 蒼",
+    "description_en": "東雲 蒼, HO1 of 贖罪郵局"
   },
   {
     "title": "猫柳  靜",
@@ -92,10 +106,12 @@
     "category": "setting",
     "subcategory": "COJ",
     "year": 2025,
-    "description": "序列驅魔HO4"
+    "description": "序列驅魔HO4",
+    "description_en": "HO4 of 序列驅魔"
   },
   {
     "title": "頭貼委託",
+    "title_en": "Headshot commission",
     "image": "images/1-1.webp",
     "category": "commission",
     "year": 2026,
@@ -103,6 +119,7 @@
   },
   {
     "title": "Q版委託",
+    "title_en": "Chibi commission",
     "image": "images/4-1.webp",
     "category": "commission",
     "year": 2026,
@@ -110,6 +127,7 @@
   },
   {
     "title": "Q版委託",
+    "title_en": "Chibi commission",
     "image": "images/5-0-1.webp",
     "category": "commission",
     "year": 2026,
@@ -117,6 +135,7 @@
   },
   {
     "title": "Q版委託",
+    "title_en": "Chibi commission",
     "image": "images/11-1.webp",
     "category": "commission",
     "year": 2026,
@@ -124,6 +143,7 @@
   },
   {
     "title": "Q版委託",
+    "title_en": "Chibi commission",
     "image": "images/14-1-1.webp",
     "category": "commission",
     "year": 2026,
@@ -131,6 +151,7 @@
   },
   {
     "title": "Q版委託",
+    "title_en": "Chibi commission",
     "image": "images/15-1.webp",
     "category": "commission",
     "year": 2026,
@@ -138,6 +159,7 @@
   },
   {
     "title": "Q版委託",
+    "title_en": "Chibi commission",
     "image": "images/16-1.webp",
     "category": "commission",
     "year": 2026,
@@ -145,6 +167,7 @@
   },
   {
     "title": "Q版委託",
+    "title_en": "Chibi commission",
     "image": "images/17-0-1.webp",
     "category": "commission",
     "year": 2026,
@@ -152,6 +175,7 @@
   },
   {
     "title": "Q版委託",
+    "title_en": "Chibi commission",
     "image": "images/18-1.webp",
     "category": "commission",
     "year": 2026,
@@ -159,6 +183,7 @@
   },
   {
     "title": "Q版委託",
+    "title_en": "Chibi commission",
     "image": "images/19.webp",
     "category": "commission",
     "year": 2026,
@@ -166,6 +191,7 @@
   },
   {
     "title": "Q版委託",
+    "title_en": "Chibi commission",
     "image": "images/20.webp",
     "category": "commission",
     "year": 2026,
@@ -173,6 +199,7 @@
   },
   {
     "title": "Q版委託",
+    "title_en": "Chibi commission",
     "image": "images/21-1.webp",
     "category": "commission",
     "year": 2026,
@@ -183,24 +210,28 @@
   },
   {
     "title": "Q版人設",
+    "title_en": "Chibi OC",
     "image": "images/25918-1.webp",
     "category": "chibi",
     "year": 2025
   },
   {
     "title": "Q版",
+    "title_en": "Chibi",
     "image": "images/25919.webp",
     "category": "chibi",
     "year": 2024
   },
   {
     "title": "Q版QQ",
+    "title_en": "Chibi QQ",
     "image": "images/25921-2.webp",
     "category": "chibi",
     "year": 2025
   },
   {
     "title": "委託",
+    "title_en": "Commission",
     "image": "images/雨天委浮水印.webp",
     "category": "commission",
     "year": 2025,
@@ -208,41 +239,50 @@
   },
   {
     "title": "難得的背景插",
+    "title_en": "A rare one with a background",
     "image": "images/喔喔三人.webp",
     "category": "illustration",
     "year": 2023
   },
   {
     "title": "頭貼",
+    "title_en": "Headshot",
     "image": "images/260824-1.webp",
     "category": "illustration",
     "year": 2026,
     "subcategory": "贈圖・換圖",
-    "description": "社團徵設定畫的無償，也是高彩背景頭貼的範例"
+    "description": "社團徵設定畫的無償，也是高彩背景頭貼的範例",
+    "description_en": "A free piece from a community OC call, also a sample for the vivid background headshot"
   },
   {
     "title": "頭貼",
+    "title_en": "Headshot",
     "image": "images/260824-2.webp",
     "category": "illustration",
     "year": 2026,
     "subcategory": "贈圖・換圖",
-    "description": "社團徵設定畫的無償，也是高彩背景頭貼的範例"
+    "description": "社團徵設定畫的無償，也是高彩背景頭貼的範例",
+    "description_en": "A free piece from a community OC call, also a sample for the vivid background headshot"
   },
   {
     "title": "頭貼",
+    "title_en": "Headshot",
     "image": "images/260825-1-1.webp",
     "category": "illustration",
     "year": 2026,
     "subcategory": "贈圖・換圖",
-    "description": "社團徵設定畫的無償，也是高彩背景頭貼的範例"
+    "description": "社團徵設定畫的無償，也是高彩背景頭貼的範例",
+    "description_en": "A free piece from a community OC call, also a sample for the vivid background headshot"
   },
   {
     "title": "頭貼",
+    "title_en": "Headshot",
     "image": "images/260825-2.webp",
     "category": "illustration",
     "year": 2026,
     "subcategory": "贈圖・換圖",
-    "description": "社團徵設定畫的無償，也是高彩背景頭貼的範例"
+    "description": "社團徵設定畫的無償，也是高彩背景頭貼的範例",
+    "description_en": "A free piece from a community OC call, also a sample for the vivid background headshot"
   },
   {
     "title": "Roza",
@@ -250,10 +290,12 @@
     "category": "illustration",
     "subcategory": "DND",
     "year": 2026,
-    "description": "DND孩，他讀斯翠海文"
+    "description": "DND孩，他讀斯翠海文",
+    "description_en": "My D&D character, who studies at Strixhaven"
   },
   {
     "title": "Q版委託",
+    "title_en": "Chibi commission",
     "image": "images/1-水印.webp",
     "category": "commission",
     "subcategory": "Q版",
@@ -261,6 +303,7 @@
   },
   {
     "title": "Q版委託",
+    "title_en": "Chibi commission",
     "image": "images/2-水印.webp",
     "category": "commission",
     "subcategory": "Q版",
@@ -268,6 +311,7 @@
   },
   {
     "title": "Q版委託",
+    "title_en": "Chibi commission",
     "image": "images/3水.webp",
     "category": "commission",
     "subcategory": "Q版",
@@ -275,6 +319,7 @@
   },
   {
     "title": "Q版委託",
+    "title_en": "Chibi commission",
     "image": "images/9-1.webp",
     "category": "commission",
     "subcategory": "Q版",
@@ -282,6 +327,7 @@
   },
   {
     "title": "Q版委託",
+    "title_en": "Chibi commission",
     "image": "images/10-1.webp",
     "category": "commission",
     "subcategory": "Q版",
@@ -289,6 +335,7 @@
   },
   {
     "title": "Q版委託",
+    "title_en": "Chibi commission",
     "image": "images/12-1.webp",
     "category": "commission",
     "subcategory": "Q版",
@@ -296,6 +343,7 @@
   },
   {
     "title": "Q版委託",
+    "title_en": "Chibi commission",
     "image": "images/13-1.webp",
     "category": "commission",
     "subcategory": "Q版",
@@ -303,14 +351,17 @@
   },
   {
     "title": "阿鎳獸設",
+    "title_en": "Nickel's fursona",
     "image": "images/260920.webp",
     "category": "setting",
     "subcategory": "原創",
     "year": 2026,
-    "description": "米克斯狗狗"
+    "description": "米克斯狗狗",
+    "description_en": "Mixed-breed dog"
   },
   {
     "title": "Q版委託",
+    "title_en": "Chibi commission",
     "image": "images/6-1.webp",
     "category": "commission",
     "subcategory": "Q版",
@@ -318,6 +369,7 @@
   },
   {
     "title": "Q版委託",
+    "title_en": "Chibi commission",
     "image": "images/7-1.webp",
     "category": "commission",
     "subcategory": "Q版",
@@ -325,6 +377,7 @@
   },
   {
     "title": "Q版委託",
+    "title_en": "Chibi commission",
     "image": "images/8.webp",
     "category": "commission",
     "subcategory": "Q版",
@@ -332,21 +385,26 @@
   },
   {
     "title": "塗鴉",
+    "title_en": "Doodle",
     "image": "images/261014.webp",
     "category": "sketch",
     "year": 2026,
-    "description": "送朋友的塗鴉"
+    "description": "送朋友的塗鴉",
+    "description_en": "A doodle for a friend"
   },
   {
     "title": "全景練習",
+    "title_en": "Panorama practice",
     "image": "images/261017.webp",
     "category": "illustration",
     "subcategory": "原創",
     "year": 2026,
-    "description": "自己練習的全景插畫"
+    "description": "自己練習的全景插畫",
+    "description_en": "A panoramic illustration for practice"
   },
   {
     "title": "插圖委託",
+    "title_en": "Illustration commission",
     "image": "images/c016.webp",
     "category": "commission",
     "subcategory": "插圖",
@@ -354,6 +412,7 @@
   },
   {
     "title": "Q版委託",
+    "title_en": "Chibi commission",
     "image": "images/c018.webp",
     "category": "commission",
     "subcategory": "Q版",
@@ -361,6 +420,7 @@
   },
   {
     "title": "設定圖委託",
+    "title_en": "Ref sheet commission",
     "image": "images/c018-1.webp",
     "category": "commission",
     "subcategory": "設定圖",
@@ -368,6 +428,7 @@
   },
   {
     "title": "交換繪",
+    "title_en": "Art trade",
     "image": "images/20261105.webp",
     "category": "illustration",
     "subcategory": "贈圖・換圖",
@@ -375,20 +436,24 @@
   },
   {
     "title": "塗鴉",
+    "title_en": "Doodle",
     "image": "images/20261117_2.webp",
     "category": "sketch",
     "year": 2026
   },
   {
     "title": "抽獎成品",
+    "title_en": "Giveaway prize",
     "image": "images/20261118.webp",
     "category": "illustration",
     "subcategory": "贈圖・換圖",
     "year": 2026,
-    "description": "Threads 無償抽獎"
+    "description": "Threads 無償抽獎",
+    "description_en": "Free Threads giveaway"
   },
   {
     "title": "頭貼委託",
+    "title_en": "Headshot commission",
     "image": "images/20261118_2_3.webp",
     "category": "commission",
     "subcategory": "頭貼",

@@ -1,5 +1,6 @@
 {
   "nickname": "總之跟鎳有關的稱呼都行",
+  "nickname_en": "Call me anything Nickel-related",
   "tags": [
     "原創仔",
     "火柴人",
@@ -8,13 +9,26 @@
     "鳥奴",
     "歐美動畫"
   ],
+  "tags_en": [
+    "OC creator",
+    "Stick figures",
+    "Furry fan",
+    "Pony fan",
+    "Bird lover",
+    "Western animation"
+  ],
   "quote": "我好想捏脆皮捏捏......",
+  "quote_en": "I really want to squish a squishy......",
   "intro": "大家好，我是阿鎳／Nickel！\n以為自己是I人\n結果對I人來說太E，對E人來說太I\n這裡柴、人、獸都有畫，畫圖幾乎都是原創，極少二創",
+  "intro_en": "Hi, I'm Nickel (阿鎳)!\nI thought I was an introvert\nTurns out I'm too extroverted for introverts and too introverted for extroverts\nI draw stick figures, humans and furries, almost all original work and very little fan art",
   "characters": [
     {
       "type": "獸設",
+      "type_en": "Fursona",
       "name": "阿鎳",
+      "name_en": "Nickel",
       "description": "米克斯狗狗\n兩邊耳朵沒有強制折哪隻可以自由折(?)",
+      "description_en": "Mixed-breed dog\nEither ear can be folded, whichever you like (?)",
       "images": [
         "images/260920.webp",
         "images/260923.webp"
@@ -22,8 +36,11 @@
     },
     {
       "type": "人設",
+      "type_en": "Human persona",
       "name": "阿鎳",
+      "name_en": "Nickel",
       "description": "女的但看起很中性\n服裝靈感是喜鵲\n衣服可以隨便換隨便穿，披肩也可以不畫",
+      "description_en": "Female, but looks pretty androgynous\nThe outfit is inspired by magpies\nFeel free to change the clothes, and the cape can be left out",
       "images": [
         "images/250125.webp",
         "images/25925.webp",
@@ -32,8 +49,11 @@
     },
     {
       "type": "柴設",
+      "type_en": "Stick-figure persona",
       "name": "阿鎳",
+      "name_en": "Nickel",
       "description": "實際上就是人設擬柴\n無口，衣服同樣可以亂穿",
+      "description_en": "Basically the human persona as a stick figure\nNo mouth, and the clothes can be anything too",
       "images": [
         "images/250307.webp"
       ]
@@ -42,40 +62,53 @@
   "links": [
     {
       "label": "匿名箱 (棉花糖)",
+      "label_en": "Anonymous question box (Marshmallow)",
       "url": "https://marshmallow-qa.com/pigfish1102?t=9zhItl&utm_medium=url_text&utm_source=promotion"
     }
   ],
   "facts": [
     {
       "label": "名字",
-      "value": "阿鎳／Nickel"
+      "label_en": "Name",
+      "value": "阿鎳／Nickel",
+      "value_en": "Nickel (阿鎳)"
     },
     {
       "label": "生日",
-      "value": "11/2"
+      "label_en": "Birthday",
+      "value": "11/2",
+      "value_en": "Nov 2"
     },
     {
       "label": "喜歡",
-      "value": "巧克力、紅茶、鳥類、皮克敏、DND"
+      "label_en": "Likes",
+      "value": "巧克力、紅茶、鳥類、皮克敏、DND",
+      "value_en": "Chocolate, black tea, birds, Pikmin, D&D"
     },
     {
       "label": "討厭",
-      "value": "小黃瓜"
+      "label_en": "Dislikes",
+      "value": "小黃瓜",
+      "value_en": "Cucumber"
     }
   ],
   "worksNote": "大部分都是歐美作品；標「淺坑」的是只看過或玩過一點點的",
+  "worksNote_en": "Mostly Western works. The ones marked “casual” are things I have only watched or played a little",
   "works": [
     {
       "category": "原創",
+      "category_en": "Original",
       "items": [
         {
           "name": "我就說我是原創仔了",
+          "name_en": "Told you I'm an OC person",
           "light": false
         }
       ]
     },
     {
       "category": "歐美動畫影集",
+      "category_en": "Western animated series",
       "items": [
         {
           "name": "MLP",
@@ -103,14 +136,17 @@
         },
         {
           "name": "龍的王子",
+          "name_en": "The Dragon Prince",
           "light": false
         },
         {
           "name": "奇幻沼澤",
+          "name_en": "Amphibia",
           "light": false
         },
         {
           "name": "奧術",
+          "name_en": "Arcane",
           "light": false
         },
         {
@@ -119,10 +155,12 @@
         },
         {
           "name": "旋風忍者",
+          "name_en": "Ninjago",
           "light": true
         },
         {
           "name": "樂高悟空小俠",
+          "name_en": "LEGO Monkie Kid",
           "light": false
         },
         {
@@ -141,46 +179,57 @@
     },
     {
       "category": "動畫電影",
+      "category_en": "Animated films",
       "items": [
         {
           "name": "馴龍高手",
+          "name_en": "How to Train Your Dragon",
           "light": false
         },
         {
           "name": "蜘蛛人：新宇宙／穿越新宇宙",
+          "name_en": "Spider-Man: Into / Across the Spider-Verse",
           "light": false
         },
         {
           "name": "魔法滿屋",
+          "name_en": "Encanto",
           "light": false
         },
         {
           "name": "青春養成記",
+          "name_en": "Turning Red",
           "light": false
         },
         {
           "name": "獵魔女團",
+          "name_en": "KPop Demon Hunters",
           "light": false
         },
         {
           "name": "荒野機器人",
+          "name_en": "The Wild Robot",
           "light": false
         },
         {
           "name": "誤闖遺忘島",
+          "name_en": "Forgotten Island",
           "light": false
         }
       ]
     },
     {
       "category": "日本動畫",
+      "category_en": "Anime",
       "items": [
         {
           "name": "吊帶襪天使",
+          "name_en": "Panty & Stocking with Garterbelt",
           "light": false
         },
         {
           "name": "寶石之國",
+          "name_en": "Land of the Lustrous",
           "light": false
         },
         {
@@ -193,47 +242,58 @@
         },
         {
           "name": "死亡筆記本",
+          "name_en": "Death Note",
           "light": false
         },
         {
           "name": "迷宮飯",
+          "name_en": "Delicious in Dungeon",
           "light": false
         },
         {
           "name": "魔法帽的工作室",
+          "name_en": "Witch Hat Atelier",
           "light": false
         },
         {
           "name": "吉伊卡哇",
+          "name_en": "Chiikawa",
           "light": false
         },
         {
           "name": "真珠美人魚",
+          "name_en": "Mermaid Melody Pichi Pichi Pitch",
           "light": false
         }
       ]
     },
     {
       "category": "真人影集/音樂劇",
+      "category_en": "Live-action series & musicals",
       "items": [
         {
           "name": "性愛自修室",
+          "name_en": "Sex Education",
           "light": false
         },
         {
           "name": "好預兆",
+          "name_en": "Good Omens",
           "light": false
         },
         {
           "name": "星期三",
+          "name_en": "Wednesday",
           "light": false
         },
         {
           "name": "勁爆女子監獄",
+          "name_en": "Orange Is the New Black",
           "light": false
         },
         {
           "name": "絕命毒師",
+          "name_en": "Breaking Bad",
           "light": false
         },
         {
@@ -260,9 +320,11 @@
     },
     {
       "category": "遊戲",
+      "category_en": "Games",
       "items": [
         {
           "name": "麥塊",
+          "name_en": "Minecraft",
           "light": false
         },
         {
@@ -291,18 +353,22 @@
         },
         {
           "name": "逆轉裁判",
+          "name_en": "Ace Attorney",
           "light": false
         },
         {
           "name": "傳送門",
+          "name_en": "Portal",
           "light": false
         },
         {
           "name": "薑餅人系列",
+          "name_en": "Cookie Run series",
           "light": true
         },
         {
           "name": "巴別塔聖歌",
+          "name_en": "Chants of Sennaar",
           "light": false
         },
         {
@@ -311,10 +377,12 @@
         },
         {
           "name": "星露谷",
+          "name_en": "Stardew Valley",
           "light": false
         },
         {
           "name": "雨世界",
+          "name_en": "Rain World",
           "light": false
         },
         {
@@ -323,18 +391,22 @@
         },
         {
           "name": "銹湖",
+          "name_en": "Rusty Lake",
           "light": false
         },
         {
           "name": "活俠傳",
+          "name_en": "Legend of Mortal",
           "light": false
         },
         {
           "name": "節奏醫生",
+          "name_en": "Rhythm Doctor",
           "light": false
         },
         {
           "name": "邪教羊",
+          "name_en": "Cult of the Lamb",
           "light": false
         },
         {
@@ -347,12 +419,14 @@
         },
         {
           "name": "皮克敏",
+          "name_en": "Pikmin",
           "light": false
         }
       ]
     },
     {
       "category": "網路創作與其他",
+      "category_en": "Web creators & others",
       "items": [
         {
           "name": "VTuber(HoloEN)",
@@ -378,6 +452,7 @@
     }
   ],
   "musicNote": "寫幾個特別喜歡的，主聽英文歌",
+  "musicNote_en": "A few favorites. I mostly listen to English songs",
   "music": [
     "Paramore",
     "Avril Lavigne",
@@ -386,68 +461,109 @@
     "P!SCO",
     "實際上還有很多超多整理不完（）"
   ],
+  "music_en": [
+    "Paramore",
+    "Avril Lavigne",
+    "Matt Maeson",
+    "The Pretty Reckless",
+    "P!SCO",
+    "…and way too many more to list ()"
+  ],
   "interests": [
     {
       "title": "TRPG",
-      "body": "偶爾有空的時候會跑團，DND、COC、COJ都有，最喜歡DND。平常都跟朋友跑為主，歡迎邀請我一起跑團"
+      "title_en": "TRPG",
+      "body": "偶爾有空的時候會跑團，DND、COC、COJ都有，最喜歡DND。平常都跟朋友跑為主，歡迎邀請我一起跑團",
+      "body_en": "I play TRPGs when I have time: D&D, CoC and CoJ, and D&D is my favorite. I mostly play with friends, so feel free to invite me to a game"
     },
     {
       "title": "客製化鍵盤",
-      "body": "很燒錢的興趣……我喜歡根據我的需求不斷的改進我的鍵盤，欣賞鍵盤的設計和做工也很有趣呢"
+      "title_en": "Custom keyboards",
+      "body": "很燒錢的興趣……我喜歡根據我的需求不斷的改進我的鍵盤，欣賞鍵盤的設計和做工也很有趣呢",
+      "body_en": "An expensive hobby… I love tweaking my keyboards to fit my needs, and admiring keyboard design and craftsmanship is fun too"
     },
     {
       "title": "烘焙",
-      "body": "其實上大學後就沒有烘焙了，不曉得現在去做會不會變成一場災難www"
+      "title_en": "Baking",
+      "body": "其實上大學後就沒有烘焙了，不曉得現在去做會不會變成一場災難www",
+      "body_en": "I haven't baked since starting university, so trying now might end in disaster lol"
     },
     {
       "title": "料理",
-      "body": "都是做一點簡單的，主要是以省錢為主才自己煮，如果有機會應該會想精進一下"
+      "title_en": "Cooking",
+      "body": "都是做一點簡單的，主要是以省錢為主才自己煮，如果有機會應該會想精進一下",
+      "body_en": "Just simple stuff, mostly to save money. I'd like to get better at it if I get the chance"
     },
     {
       "title": "畫圖",
-      "body": "這個，就，你點開我的自介連結前就應該已經知道我有在畫圖了吧w"
+      "title_en": "Drawing",
+      "body": "這個，就，你點開我的自介連結前就應該已經知道我有在畫圖了吧w",
+      "body_en": "Well… you probably already knew I draw before you clicked my profile link lol"
     },
     {
       "title": "獨立遊戲",
-      "body": "比起興趣更像是夢想吧，想學程式然後做出很厲害的獨立遊戲"
+      "title_en": "Indie games",
+      "body": "比起興趣更像是夢想吧，想學程式然後做出很厲害的獨立遊戲",
+      "body_en": "More of a dream than a hobby: I want to learn programming and make a really cool indie game"
     }
   ],
   "guide": [
     {
       "q": "喜歡私訊還是貼文互動？",
-      "a": "留言互動居多！\n主要是私訊比較容易詞窮TT"
+      "q_en": "Do you prefer DMs or interacting on posts?",
+      "a": "留言互動居多！\n主要是私訊比較容易詞窮TT",
+      "a_en": "Mostly comments!\nI tend to run out of things to say in DMs TT"
     },
     {
       "q": "FB友限版上都發些什麼？",
-      "a": "分享文跟一些生活文，還有一堆有的沒的廢話\n或是一些不敢公開的原創mur也會放友限"
+      "q_en": "What do you post for FB friends only?",
+      "a": "分享文跟一些生活文，還有一堆有的沒的廢話\n或是一些不敢公開的原創mur也會放友限",
+      "a_en": "Shared posts, life updates and lots of random rambling\nAlso some original-character murmurs I'd rather not post publicly"
     },
     {
       "q": "想認識什麼樣的朋友？",
-      "a": "原創仔、柴圈人、小馬迷、獸控……之類的\n或是雲科數媒人也可以\n以上都不是的話也沒關係，歡迎歡迎！"
+      "q_en": "What kind of friends are you looking for?",
+      "a": "原創仔、柴圈人、小馬迷、獸控……之類的\n或是雲科數媒人也可以\n以上都不是的話也沒關係，歡迎歡迎！",
+      "a_en": "OC creators, stick-figure folks, pony fans, furry lovers… that kind of thing\nFellow YunTech Digital Media Design people are welcome too\nIf you're none of the above, that's totally fine, come say hi!"
     },
     {
       "q": "可以約一起玩遊戲嗎？",
-      "a": "可以！麥塊、REPO、DST 等等都可以一起玩\n不過我會3D暈，如果要約3D遊戲要有我不能玩很久的心理準備TT"
+      "q_en": "Can I invite you to play games?",
+      "a": "可以！麥塊、REPO、DST 等等都可以一起玩\n不過我會3D暈，如果要約3D遊戲要有我不能玩很久的心理準備TT",
+      "a_en": "Sure! Minecraft, REPO, DST and more\nBut I get 3D motion sickness, so for 3D games, be prepared that I can't play for long TT"
     },
     {
       "q": "可以暗殺嗎?",
-      "a": "可以! 暗殺前不用問沒關係的\n(暗殺指的是偷畫我oc給我不是真的暗殺(怕)"
+      "q_en": "Can I do a sneak attack?",
+      "a": "可以! 暗殺前不用問沒關係的\n(暗殺指的是偷畫我oc給我不是真的暗殺(怕)",
+      "a_en": "Yes! No need to ask first\n(A “sneak attack” means secretly drawing my OC as a gift, not a real attack (scared))"
     }
   ],
   "dislikes": [
     {
       "title": "基本上沒有",
+      "title_en": "Basically none",
       "items": [
         "人很善良，幾乎沒有雷點，放心來聊天"
+      ],
+      "items_en": [
+        "I'm pretty easygoing with almost no dislikes, so feel free to chat"
       ]
     },
     {
       "title": "雖然寫基本上沒有……",
+      "title_en": "Although I said basically none…",
       "items": [
         "人與人之間的基本禮貌還是該有的！",
         "不要拿我的圖去餵AI",
         "聊R18話題前先確認我想不想聊",
         "不喜歡種族/性別歧視笑話，我認為這是基本"
+      ],
+      "items_en": [
+        "Basic courtesy between people still matters!",
+        "Don't feed my art to AI",
+        "Check whether I'm up for it before bringing up R18 topics",
+        "I don't like racist or sexist jokes. I think that's the bare minimum"
       ]
     }
   ]

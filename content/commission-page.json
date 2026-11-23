@@ -1,9 +1,13 @@
 {
   "greeting": "哈囉！\n歡迎光臨阿鎳的繪圖小工坊 (手舞足蹈)\n\n委託流程：\n討論→草稿→修改→報價→匯款→完稿",
+  "greeting_en": "Hello!\nWelcome to Nickel's little art workshop (happy dance)\n\nHow it works:\nDiscussion → Sketch → Revisions → Quote → Payment → Final",
   "contact": "有任何問題歡迎私訊詢問，社群連結都在頁尾",
+  "contact_en": "Feel free to DM me with any questions. My social links are at the bottom of the page",
   "queueUrl": "https://docs.google.com/spreadsheets/d/1jcKvQ3ReenH4BKC7isXaLeZyEmJ5j_dLDJhO7ZElBBs/edit?usp=sharing",
   "queueLabel": "查看排單表",
+  "queueLabel_en": "View queue",
   "acceptNote": "接：原創/二創/柴/獸/人外/夢向/些許血腥\n不接：R18/寫實/爭議坑/仿畫風/服裝設計/人類\n一般項目需附參考圖，純文字設定請選擇獸設設定圖並加購設計\n複雜機械可能不太擅長，可以要求試吃再決定要不要委(?)",
+  "acceptNote_en": "Will draw: original / fan art / stick figures / furries / non-humans / x-reader / mild gore\nWon't draw: R18 / realism / controversial fandoms / style imitation / outfit design / humans\nRegular items need a reference image. For text-only designs, choose the Fursona Ref Sheet and add the design option\nComplex machinery may not be my strong suit, so feel free to ask for a sample first (?)",
   "rules": [
     "草稿修改只提供兩次，除非畫錯設定",
     "本人不太會通靈，請提供多一點參考",
@@ -12,19 +16,36 @@
     "印製需求請提前告知用途和尺寸",
     "禁止將作品用於 AI 訓練、生成或修改 ((完全買斷除外))"
   ],
+  "rules_en": [
+    "Sketch revisions are limited to two, unless I got the design wrong",
+    "I can't read minds, so please give me plenty of references",
+    "Unless you bought the rights, please credit me when posting",
+    "Size: chibis and headshots are 2150 × 2150 px; other items default to A4 at 300 DPI",
+    "If you plan to print, tell me the purpose and size in advance",
+    "Using my work for AI training, generation or editing is prohibited ((except with a full buyout))"
+  ],
   "policies": [
     {
       "title": "付款與分期",
+      "title_en": "Payment & installments",
       "items": [
         "預設在草稿確認後一次付清，收到款項後開始完稿",
         "價格超過 2000 可以申請分期",
         "分期需要先付到總金額的 50% 以上才會開始完稿，剩下的款項付清後才交付檔案",
         "未付清前，角色設計和作品的所有權仍屬於繪師",
         "約定付款日後 7 天仍未付清，已付款項不退還、不交付檔案，並列入黑名單"
+      ],
+      "items_en": [
+        "By default, pay in full once the sketch is approved. I start the final piece after receiving payment",
+        "Orders over NT$2,000 can be paid in installments",
+        "With installments, at least 50% of the total must be paid before I start the final piece, and the files are delivered once the rest is paid",
+        "Until paid in full, the character design and the artwork remain the artist's property",
+        "If payment is still incomplete 7 days after the agreed date, payments made are non-refundable, the files won't be delivered, and you will be blacklisted"
       ]
     },
     {
       "title": "純文字設計 ((限獸設設定圖加購))",
+      "title_en": "Text-only design ((add-on for Fursona Ref Sheets only))",
       "items": [
         "有明確的方向和配色，例如已經確定物種、花紋，或有動物照片、配色圖等參考，只需要補細節：+600",
         "從零發想造型和配色：+800",
@@ -32,38 +53,68 @@
         "會先提供草圖確認設計方向，方向確認後可以修改 2 次，之後要大改（換物種、換整體配色等）視為重新設計，另外計價",
         "以上設計費都不含服裝設計，目前暫不接服裝設計；有參考圖的簡單 T 恤、外套或襯衫不算服裝設計，可以照常畫",
         "付清全額後角色設計歸委託人；如果因為未付款被列入黑名單，角色設計會收回並公開單獨販售"
+      ],
+      "items_en": [
+        "Clear direction and colors (e.g. species and markings already decided, or animal photos and palettes as reference), only details to fill in: +NT$600",
+        "Designing the look and colors from scratch: +NT$800",
+        "Lots of accessories, markings or a complex structure: from +NT$1,000",
+        "I'll send a sketch to confirm the design direction first. After that you get 2 revisions; major changes (a new species, a new overall palette, etc.) count as a new design and are charged separately",
+        "Design fees don't include outfit design, which I'm not taking for now. Simple T-shirts, jackets or shirts with a reference don't count as outfit design and are fine",
+        "Once paid in full, the character design is yours. If you're blacklisted for non-payment, the design is reclaimed and sold publicly as a standalone design"
       ]
     },
     {
       "title": "公開規則",
+      "title_en": "Posting rules",
       "items": [
         "成圖預設公開在我的FB和Threads等等社群上（還有此網站）",
         "完全不公開在個人頁：×2",
         "延後公開：1 個月內不加價，1 到 2 個月 ×1.5，超過 2 個月比照不公開 ×2",
         "商用如果需要完全不公開，請選擇買斷 ×5；買斷已含對應的展示限制，不另外加收"
+      ],
+      "items_en": [
+        "Finished pieces are posted on my FB, Threads and other socials by default (and on this site)",
+        "Not posted on my pages at all: ×2",
+        "Delayed posting: free within 1 month, ×1.5 for 1–2 months, and beyond 2 months it counts as not posting (×2)",
+        "For commercial use with no posting at all, please choose Buyout ×5. Buyouts already include the matching display limits at no extra charge"
       ]
     }
   ],
   "license": {
     "title": "授權與使用範圍",
+    "title_en": "License & usage",
     "columns": [
       "非商用 ×1",
       "商用 ×2.5",
       "買斷 ×4 ((保留作品集))",
       "買斷 ×5 ((完全不展示))"
     ],
+    "columns_en": [
+      "Personal ×1",
+      "Commercial ×2.5",
+      "Buyout ×4 ((portfolio kept))",
+      "Buyout ×5 ((no display))"
+    ],
     "rows": [
       {
         "label": "交付檔案",
+        "label_en": "Files delivered",
         "values": [
           "透明底 PNG",
           "透明底 PNG＋分層 PSD ((線稿／上色／背景))",
           "完整圖層 PSD ((可附 .clip))",
           "完整圖層 PSD ((可附 .clip))"
+        ],
+        "values_en": [
+          "Transparent PNG",
+          "Transparent PNG + layered PSD ((lineart / color / background))",
+          "Fully layered PSD ((.clip on request))",
+          "Fully layered PSD ((.clip on request))"
         ]
       },
       {
         "label": "分享圖片",
+        "label_en": "Share the image",
         "values": [
           "✓",
           "✓",
@@ -73,6 +124,7 @@
       },
       {
         "label": "作為頭貼、桌布",
+        "label_en": "Use as avatar or wallpaper",
         "values": [
           "✓",
           "✓",
@@ -82,6 +134,7 @@
       },
       {
         "label": "印製自留品",
+        "label_en": "Print for personal keeping",
         "values": [
           "✓",
           "✓",
@@ -91,8 +144,15 @@
       },
       {
         "label": "印製免費發放品",
+        "label_en": "Print free giveaways",
         "values": [
           "✓ ((合計 20 個以下))",
+          "✓",
+          "✓",
+          "✓"
+        ],
+        "values_en": [
+          "✓ ((20 pieces or fewer in total))",
           "✓",
           "✓",
           "✓"
@@ -100,6 +160,7 @@
       },
       {
         "label": "印製販售品",
+        "label_en": "Print items for sale",
         "values": [
           "✗",
           "✓",
@@ -109,6 +170,7 @@
       },
       {
         "label": "作為創作素材",
+        "label_en": "Use as material in your own works",
         "values": [
           "✗",
           "✓",
@@ -118,6 +180,7 @@
       },
       {
         "label": "向他人收費展示",
+        "label_en": "Display for paid viewing",
         "values": [
           "✗",
           "✓",
@@ -127,6 +190,7 @@
       },
       {
         "label": "二次修改後發布",
+        "label_en": "Edit and repost",
         "values": [
           "✗",
           "✗",
@@ -136,6 +200,7 @@
       },
       {
         "label": "轉賣",
+        "label_en": "Resell",
         "values": [
           "✗",
           "✗",
@@ -145,6 +210,7 @@
       },
       {
         "label": "署自己的名",
+        "label_en": "Claim it as your own",
         "values": [
           "✗",
           "✗",
@@ -154,24 +220,39 @@
       },
       {
         "label": "繪師：加浮水印展示",
+        "label_en": "Artist: show with watermark",
         "values": [
           "✓",
           "✓",
           "委託人公開後",
+          "✗"
+        ],
+        "values_en": [
+          "✓",
+          "✓",
+          "After you reveal it",
           "✗"
         ]
       },
       {
         "label": "繪師：放入作品集",
+        "label_en": "Artist: add to portfolio",
         "values": [
           "✓",
           "✓",
           "委託人公開後",
           "✗"
+        ],
+        "values_en": [
+          "✓",
+          "✓",
+          "After you reveal it",
+          "✗"
         ]
       },
       {
         "label": "繪師：無浮水印展示",
+        "label_en": "Artist: show without watermark",
         "values": [
           "✓",
           "✗",
@@ -181,6 +262,7 @@
       },
       {
         "label": "繪師：公開繪製過程",
+        "label_en": "Artist: share the process",
         "values": [
           "✓",
           "✗",
@@ -190,6 +272,7 @@
       },
       {
         "label": "繪師：一圖多賣",
+        "label_en": "Artist: sell the same piece again",
         "values": [
           "✗",
           "✗",
@@ -201,12 +284,22 @@
     "notes": [
       "大量商品化、品牌長期使用、獨家授權等情況另外報價",
       "買斷需簽訂契約"
+    ],
+    "notes_en": [
+      "Large-scale merchandising, long-term brand use and exclusive licenses are quoted separately",
+      "Buyouts require a signed contract"
     ]
   },
   "otherNote": "以上項目以外的委託皆為浮動價格，歡迎私訊討論。",
+  "otherNote_en": "Anything beyond the items above is priced case by case. Feel free to DM me.",
   "aftercare": [
     "可協助提供去背檔，用於製作個人周邊",
     "完稿後發現紋路漏畫或設定錯誤，可免費修改",
     "設定小幅更新可加購修改，大幅更新恕不受理(請當另外一張委)"
+  ],
+  "aftercare_en": [
+    "I can provide a background-removed file for making personal merch",
+    "If missing markings or design errors turn up after the final, I'll fix them for free",
+    "Small design updates can be added for a fee; major updates aren't accepted (please order a new piece)"
   ]
 }

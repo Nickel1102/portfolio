@@ -38,6 +38,9 @@ content:
           - name: platform
             label: 平台名稱（例：Instagram）
             type: string
+          - name: platform_en
+            label: 平台名稱（英文）
+            type: string
           - name: handle
             label: 帳號（例：@your.handle）
             type: string
@@ -55,15 +58,28 @@ content:
       - name: nickname
         label: 暱稱／稱呼方式
         type: string
+      - name: nickname_en
+        label: 暱稱／稱呼方式（英文）
+        type: string
       - name: tags
         label: 興趣標籤
+        type: string
+        list: true
+      - name: tags_en
+        label: 興趣標籤（英文）
         type: string
         list: true
       - name: quote
         label: 座右銘
         type: string
+      - name: quote_en
+        label: 座右銘（英文）
+        type: string
       - name: intro
         label: 自我介紹（換行會保留）
+        type: text
+      - name: intro_en
+        label: 自我介紹（英文）
         type: text
       - name: characters
         label: 我的角色（獸設／柴設／人設⋯，每個角色可放多張圖輪播）
@@ -73,11 +89,20 @@ content:
           - name: type
             label: 分頁名稱（例：獸設）
             type: string
+          - name: type_en
+            label: 分頁名稱（英文）
+            type: string
           - name: name
             label: 角色名字
             type: string
+          - name: name_en
+            label: 角色名字（英文）
+            type: string
           - name: description
             label: 角色介紹（換行會保留）
+            type: text
+          - name: description_en
+            label: 角色介紹（英文）
             type: text
           - name: images
             label: 設定圖（可多張，第一張最先顯示）
@@ -91,11 +116,18 @@ content:
           - name: label
             label: 名稱
             type: string
+          - name: label_en
+            label: 名稱（英文）
+            type: string
           - name: url
             label: 網址
             type: string
       - name: highlights
         label: 經歷
+        type: string
+        list: true
+      - name: highlights_en
+        label: 經歷（英文）
         type: string
         list: true
       - name: facts
@@ -106,8 +138,14 @@ content:
           - name: label
             label: 項目（例：生日）
             type: string
+          - name: label_en
+            label: 項目（英文）
+            type: string
           - name: value
             label: 內容
+            type: string
+          - name: value_en
+            label: 內容（英文）
             type: string
       - name: groups
         label: 條列區塊（大家眼中的我、使命和理想、癖好⋯）
@@ -117,12 +155,22 @@ content:
           - name: title
             label: 標題
             type: string
+          - name: title_en
+            label: 標題（英文）
+            type: string
           - name: items
             label: 條列
             type: string
             list: true
+          - name: items_en
+            label: 條列（英文）
+            type: string
+            list: true
       - name: worksNote
         label: 有坑的作品：說明
+        type: string
+      - name: worksNote_en
+        label: 有坑的作品：說明（英文）
         type: string
       - name: works
         label: 有坑的作品（依分類，每個分類是一個下拉選單）
@@ -132,6 +180,9 @@ content:
           - name: category
             label: 分類名稱（例：遊戲）
             type: string
+          - name: category_en
+            label: 分類名稱（英文）
+            type: string
           - name: items
             label: 作品
             type: object
@@ -140,6 +191,9 @@ content:
               - name: name
                 label: 作品名稱
                 type: string
+              - name: name_en
+                label: 作品名稱（英文）
+                type: string
               - name: light
                 label: 淺坑
                 type: boolean
@@ -147,8 +201,15 @@ content:
       - name: musicNote
         label: 音樂說明
         type: string
+      - name: musicNote_en
+        label: 音樂說明（英文）
+        type: string
       - name: music
         label: 喜歡的音樂
+        type: string
+        list: true
+      - name: music_en
+        label: 喜歡的音樂（英文）
         type: string
         list: true
       - name: interests
@@ -159,8 +220,14 @@ content:
           - name: title
             label: 興趣名稱
             type: string
+          - name: title_en
+            label: 興趣名稱（英文）
+            type: string
           - name: body
             label: 詳細內容
+            type: text
+          - name: body_en
+            label: 詳細內容（英文）
             type: text
       - name: guide
         label: 互動指南
@@ -170,8 +237,14 @@ content:
           - name: q
             label: 問題
             type: string
+          - name: q_en
+            label: 問題（英文）
+            type: string
           - name: a
             label: 回答
+            type: text
+          - name: a_en
+            label: 回答（英文）
             type: text
       - name: dislikes
         label: 雷點
@@ -181,8 +254,15 @@ content:
           - name: title
             label: 標題
             type: string
+          - name: title_en
+            label: 標題（英文）
+            type: string
           - name: items
             label: 條列
+            type: string
+            list: true
+          - name: items_en
+            label: 條列（英文）
             type: string
             list: true
 
@@ -198,6 +278,9 @@ content:
         label: 作品標題
         type: string
         required: true
+      - name: title_en
+        label: 作品標題（英文）
+        type: string
       - name: image
         label: 圖片
         type: image
@@ -233,6 +316,9 @@ content:
       - name: description
         label: 作品說明（可留空）
         type: text
+      - name: description_en
+        label: 作品說明（英文）
+        type: text
 
   # ───────── 委託項目 ─────────
   - name: commissions
@@ -246,6 +332,9 @@ content:
         label: 項目名稱（例：頭貼）
         type: string
         required: true
+      - name: name_en
+        label: 項目名稱（英文）
+        type: string
       - name: open
         label: 開放中
         type: boolean
@@ -253,8 +342,14 @@ content:
       - name: price
         label: 價格（例：NT$700）
         type: string
+      - name: price_en
+        label: 價格（英文）
+        type: string
       - name: delivery
         label: 交稿時間（例：約 3–4 週）
+        type: string
+      - name: delivery_en
+        label: 交稿時間（英文）
         type: string
       - name: image
         label: 範例圖・封面（第一張，顯示在卡片上；可留空）
@@ -266,8 +361,15 @@ content:
       - name: description
         label: 項目說明
         type: text
+      - name: description_en
+        label: 項目說明（英文）
+        type: text
       - name: rules
         label: 細項規則
+        type: string
+        list: true
+      - name: rules_en
+        label: 細項規則（英文）
         type: string
         list: true
 
@@ -281,11 +383,17 @@ content:
       - name: title
         label: 存錢筒名稱（例：夢想獸裝基金）
         type: string
+      - name: title_en
+        label: 存錢筒名稱（英文）
+        type: string
       - name: goal
         label: 目標金額（例：50000）
         type: number
       - name: note
         label: 一句話說明（可留空）
+        type: text
+      - name: note_en
+        label: 一句話說明（英文）
         type: text
       - name: entries
         label: 存入紀錄（每存一筆就新增一列；總額自動加總，花掉的話填負數）
@@ -312,8 +420,14 @@ content:
       - name: greeting
         label: 開場問候（換行會保留）
         type: text
+      - name: greeting_en
+        label: 開場問候（英文）
+        type: text
       - name: contact
         label: 聯絡方式
+        type: string
+      - name: contact_en
+        label: 聯絡方式（英文）
         type: string
       - name: queueUrl
         label: 排單表網址（Trello 等，可留空）
@@ -321,11 +435,21 @@ content:
       - name: queueLabel
         label: 排單表按鈕文字
         type: string
+      - name: queueLabel_en
+        label: 排單表按鈕文字（英文）
+        type: string
       - name: acceptNote
         label: 接受／不接受的題材
         type: text
+      - name: acceptNote_en
+        label: 接受／不接受的題材（英文）
+        type: text
       - name: rules
         label: 委託須知（用 ((文字)) 包起來會顯示成小字）
+        type: string
+        list: true
+      - name: rules_en
+        label: 委託須知（英文）
         type: string
         list: true
       - name: policies
@@ -336,8 +460,15 @@ content:
           - name: title
             label: 標題
             type: string
+          - name: title_en
+            label: 標題（英文）
+            type: string
           - name: items
             label: 條列
+            type: string
+            list: true
+          - name: items_en
+            label: 條列（英文）
             type: string
             list: true
       - name: license
@@ -347,8 +478,15 @@ content:
           - name: title
             label: 標題
             type: string
+          - name: title_en
+            label: 標題（英文）
+            type: string
           - name: columns
             label: 欄位（例：非商用 ×1）
+            type: string
+            list: true
+          - name: columns_en
+            label: 欄位（英文）
             type: string
             list: true
           - name: rows
@@ -359,18 +497,36 @@ content:
               - name: label
                 label: 項目
                 type: string
+              - name: label_en
+                label: 項目（英文）
+                type: string
               - name: values
                 label: 各欄內容
+                type: string
+                list: true
+              - name: values_en
+                label: 各欄內容（英文）
                 type: string
                 list: true
           - name: notes
             label: 表格下方註記
             type: string
             list: true
+          - name: notes_en
+            label: 表格下方註記（英文）
+            type: string
+            list: true
       - name: otherNote
         label: 其他項目提示
         type: string
+      - name: otherNote_en
+        label: 其他項目提示（英文）
+        type: string
       - name: aftercare
         label: 售後服務
+        type: string
+        list: true
+      - name: aftercare_en
+        label: 售後服務（英文）
         type: string
         list: true

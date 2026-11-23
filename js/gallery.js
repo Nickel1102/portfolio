@@ -4,7 +4,7 @@
    ============================================================= */
 (() => {
   'use strict';
-  const { esc, asList, src, loadJSON, errorHTML, lightbox } = window.Site;
+  const { esc, asList, src, loadJSON, errorHTML, lightbox, T } = window.Site;
   const $ = (id) => document.getElementById(id);
   const PATH = 'content/gallery.json';
   const PAGE_SIZE = 24; // 每次顯示的數量
@@ -18,7 +18,7 @@
     { id: 'chibi', label: 'Q版' },
     { id: 'sketch', label: '速寫' },
   ];
-  const catLabel = (id) => (CATEGORIES.find((c) => c.id === id) || {}).label || id || '';
+  const catLabel = (id) => T((CATEGORIES.find((c) => c.id === id) || {}).label || id || '');
 
   const tabs = $('gallery-tabs');
   const panel = $('gallery-panel');
@@ -37,15 +37,15 @@
   const inCat = () => (cat === 'all' ? items : items.filter((it) => it.category === cat));
   const current = () => inCat().filter((it) => sub === 'all' || (it.subcategory || '') === sub);
   const variantsOf = (it) => [...new Set([it.image, ...asList(it.variants).map((v) => (typeof v === 'string' ? v : v && (v.image || v.src)))].filter(Boolean))];
-  const metaOf = (it) => [catLabel(it.category), it.subcategory, it.year].filter(Boolean).join(' · ');
+  const metaOf = (it) => [catLabel(it.category), it.subcategory && T(it.subcategory), it.year].filter(Boolean).join(' · ');
 
   function renderTabs() {
     const used = CATEGORIES.filter((c) => items.some((it) => it.category === c.id));
-    tabList = [{ id: 'all', label: '全部', n: items.length }, ...used.map((c) => ({ ...c, n: items.filter((it) => it.category === c.id).length }))];
+    tabList = [{ id: 'all', label: T('全部'), n: items.length }, ...used.map((c) => ({ ...c, label: T(c.label), n: items.filter((it) => it.category === c.id).length }))];
     tabs.innerHTML = tabList.map((t) => `
       <button class="tab" type="button" role="tab" id="tab-${t.id}" data-cat="${t.id}" aria-controls="gallery-panel">
         <span class="tab__label">${esc(t.label)}</span>
-        <span class="tab__count">${t.n} 件</span>
+        <span class="tab__count">${T('{n} 件', { n: t.n })}</span>
       </button>`).join('');
   }
 
@@ -55,7 +55,7 @@
       subs.innerHTML = '';
       return;
     }
-    const chips = [['all', '全部'], ...names.map((n) => [n, n])];
+    const chips = [['all', T('全部')], ...names.map((n) => [n, T(n)])];
     subs.innerHTML = chips.map(([v, label]) =>
       `<button class="chip" type="button" data-sub="${esc(v)}" aria-pressed="${v === sub}">${esc(label)}</button>`).join('');
   }
@@ -65,25 +65,25 @@
     const visible = list.slice(0, shown);
     grid.innerHTML = visible.map((it, i) => `
       <div class="piece">
-        <button class="piece__btn" type="button" data-index="${i}" aria-label="放大檢視：${esc(it.title || '作品')}，${esc(metaOf(it))}${variantsOf(it).length > 1 ? `，有 ${variantsOf(it).length - 1} 張差分` : ''}">
-          ${variantsOf(it).length > 1 ? `<span class="piece__badge" aria-hidden="true">差分 ${variantsOf(it).length - 1}</span>` : ''}
-          <img src="${esc(src(it.image))}" alt="${esc(it.title || '作品')}" loading="lazy" decoding="async">
+        <button class="piece__btn" type="button" data-index="${i}" aria-label="${esc(T('放大檢視：{title}，{meta}', { title: it.title || T('作品'), meta: metaOf(it) }))}${variantsOf(it).length > 1 ? esc(T('，有 {n} 張差分', { n: variantsOf(it).length - 1 })) : ''}">
+          ${variantsOf(it).length > 1 ? `<span class="piece__badge" aria-hidden="true">${window.Site.isEn ? `+${variantsOf(it).length - 1} variant${variantsOf(it).length > 2 ? 's' : ''}` : T('差分 {k}', { k: variantsOf(it).length - 1 })}</span>` : ''}
+          <img src="${esc(src(it.image))}" alt="${esc(it.title || T('作品'))}" loading="lazy" decoding="async">
           <span class="piece__overlay" aria-hidden="true">
             <svg class="piece__zoom" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5M11 8.5v5M8.5 11h5"/></svg>
-            <span class="piece__title od-clamp-2">${esc(it.title || '未命名作品')}</span>
+            <span class="piece__title od-clamp-2">${esc(it.title || T('未命名作品'))}</span>
             <span class="piece__meta">${esc(metaOf(it))}</span>
           </span>
         </button>
       </div>`).join('');
     grid.setAttribute('aria-busy', 'false');
-    count.textContent = list.length ? `共 ${list.length} 件` : '';
+    count.textContent = list.length ? T('共 {n} 件', { n: list.length }) : '';
 
     state.hidden = list.length > 0;
-    if (!list.length) state.textContent = items.length ? '這個分類還沒放圖。' : '圖還在整理，之後會慢慢放上來。';
+    if (!list.length) state.textContent = items.length ? T('這個分類還沒放圖。') : T('圖還在整理，之後會慢慢放上來。');
 
     const remaining = list.length - visible.length;
     more.hidden = remaining <= 0;
-    more.textContent = `看更多作品（還有 ${remaining} 件）`;
+    more.textContent = T('看更多作品（還有 {n} 件）', { n: remaining });
 
     if (typeof focusFrom === 'number') {
       const btn = grid.querySelector(`[data-index="${focusFrom}"]`);
