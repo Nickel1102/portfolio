@@ -51,11 +51,11 @@
 }
 /* /OD-LAYOUT-PRIMITIVES v1 */
   </style>
-  <link rel="stylesheet" href="css/style.css?v=20261124b">
-  <link rel="stylesheet" href="css/savings.css?v=20261124b">
-  <script src="js/common.js?v=20261124b" defer></script>
-  <script src="js/commissions.js?v=20261124b" defer></script>
-  <script src="js/savings.js?v=20261124b" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=20261124c">
+  <link rel="stylesheet" href="css/savings.css?v=20261124c">
+  <script src="js/common.js?v=20261124c" defer></script>
+  <script src="js/commissions.js?v=20261124c" defer></script>
+  <script src="js/savings.js?v=20261124c" defer></script>
 </head>
 <body data-page-title="委託">
   <a class="skip-link" href="#main">跳到主要內容</a>
@@ -128,6 +128,7 @@
               <span class="tally__cap">目前開放項目</span>
             </div>
             <a class="btn btn--primary" id="shop-queue" href="#" target="_blank" rel="noopener noreferrer" hidden>查看排單表</a>
+            <a class="btn btn--ghost" href="#rules" data-open-rules>委託前必讀：委託須知</a>
             <a class="btn btn--ghost" href="#items">看委託項目</a>
           </aside>
         </div>
@@ -142,8 +143,8 @@
             <h2 id="rules-title">委託須知</h2>
           </div>
         </header>
-        <details class="fold fold--box">
-          <summary><span class="marker">下單即表示同意以下規範（點開閱讀）</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <details class="fold fold--box fold--must" id="rules-fold">
+          <summary><span class="must__head"><span class="must__badge">必讀</span><span class="must__text"><span class="marker">委託前請先讀完，下單即表示同意以下規範</span><small class="must__hint">點開閱讀</small></span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
           <div class="fold__body">
             <ol class="rules-list" id="shop-rules"></ol>
             <div class="policies" id="shop-policies"></div>

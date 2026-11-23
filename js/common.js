@@ -109,6 +109,12 @@ window.Site = (() => {
     '委託須知': 'Commission terms',
     '下單即表示同意以下規範（點開閱讀）': 'Commissioning me means you agree to the terms below (click to read)',
     '委託項目': 'Commission types',
+    '必讀': 'Must read',
+    '委託前必讀：委託須知': 'Read first: Commission terms',
+    '委託前請先讀完，下單即表示同意以下規範': 'Please read before commissioning. Placing an order means you agree to these terms',
+    '點開閱讀': 'Click to read',
+    '最後更新 {d}': 'Last updated {d}',
+    '瀏覽次數 {n}': '{n} views',
     '售後服務': 'Aftercare',
     '授權與使用範圍': 'License & usage',
     '（可左右捲動）': ' (scrollable)',
@@ -369,8 +375,47 @@ window.Site = (() => {
     });
     nav.appendChild(li);
   }
+  /* ── 頁尾小字：最後更新日期、瀏覽次數 ── */
+  function addSiteMeta() {
+    const bottom = document.querySelector('.site-footer__bottom');
+    if (!bottom) return;
+    const meta = document.createElement('p');
+    meta.className = 'site-meta';
+    meta.innerHTML = '<span class="site-meta__updated" hidden></span><span class="site-meta__views" hidden></span>';
+    const first = bottom.firstElementChild;
+    if (first) first.after(meta); else bottom.appendChild(meta);
+    const updated = meta.querySelector('.site-meta__updated');
+    const views = meta.querySelector('.site-meta__views');
+
+    // 最後更新：GitHub Pages 每次部署都會更新檔案的 Last-Modified
+    fetch('content/site.json', { method: 'HEAD', cache: 'no-cache' }).then((r) => {
+      const lm = r.headers.get('Last-Modified');
+      const d = lm ? new Date(lm) : null;
+      if (!d || isNaN(d)) return;
+      const text = isEn
+        ? d.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' })
+        : `${d.getFullYear()}/${String(d.getMonth() + 1).padStart(2, '0')}/${String(d.getDate()).padStart(2, '0')}`;
+      updated.textContent = T('最後更新 {d}', { d: text });
+      updated.hidden = false;
+    }).catch(() => {});
+
+    // 瀏覽次數：每個瀏覽器分頁階段只算一次；本機預覽不計數
+    const COUNTER = 'https://api.counterapi.dev/v1/nickel1102-portfolio/visits';
+    let counted = false;
+    try { counted = sessionStorage.getItem('counted') === '1'; } catch (e) { /* 無痕模式 */ }
+    const live = /\.github\.io$/.test(location.hostname);
+    fetch(live && !counted ? `${COUNTER}/up` : COUNTER).then((r) => (r.ok ? r.json() : Promise.reject())).then((d) => {
+      const n = Number(d && d.count);
+      if (!Number.isFinite(n)) return;
+      if (live) { try { sessionStorage.setItem('counted', '1'); } catch (e) { /* 無痕模式 */ } }
+      views.textContent = T('瀏覽次數 {n}', { n: n.toLocaleString('en-US') });
+      views.hidden = false;
+    }).catch(() => {});
+  }
+
   translateStatic();
   addLangToggle();
+  addSiteMeta();
 
   return { esc, asList, src, loadJSON, errorHTML, icons, lightbox, site, T, isEn, lang: LANG };
 })();

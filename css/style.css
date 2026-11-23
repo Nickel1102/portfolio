@@ -1282,3 +1282,26 @@ button { font: inherit; color: inherit; }
   .site-nav a, .lang-toggle { padding-inline: 6px; }
   .site-nav a, .lang-toggle { font-size: 15px; }
 }
+
+/* 委託須知：必讀樣式 */
+.fold--must {
+  border: 2px solid var(--c-navy);
+  border-left-width: 6px;
+  box-shadow: 0 0 0 4px color-mix(in oklab, var(--c-cyan), transparent 70%);
+}
+.fold--must:last-child { border-bottom-width: 2px; }
+.must__head { display: flex; align-items: center; gap: var(--space-3); min-width: 0; }
+.must__badge {
+  flex: none;
+  padding: 2px var(--space-2);
+  font-size: var(--fs-sm); font-weight: 700; letter-spacing: 0.08em; line-height: 1.6;
+  color: var(--c-navy); background: var(--c-cyan);
+  border-radius: var(--radius-md);
+}
+.must__text { display: grid; gap: 2px; min-width: 0; }
+.must__hint { font-size: var(--fs-sm); font-weight: 400; color: var(--ink-soft); }
+.fold--must[open] .must__hint { display: none; }
+
+/* 頁尾小字：最後更新、瀏覽次數 */
+.site-meta { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); font-size: 12px; color: var(--dark-ink-soft); opacity: 0.85; }
+.site-meta:not(:has(span:not([hidden]))) { display: none; }

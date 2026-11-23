@@ -135,6 +135,12 @@
     state.innerHTML = errorHTML('content/commissions.json');
   });
 
+  /* 「委託前必讀」按鈕和 #rules 網址：捲到委託須知並自動展開 */
+  const rulesFold = $('rules-fold');
+  const openRules = () => { if (rulesFold) rulesFold.open = true; };
+  document.querySelectorAll('[data-open-rules]').forEach((a) => a.addEventListener('click', openRules));
+  if (location.hash === '#rules') openRules();
+
   list.addEventListener('click', (e) => {
     const btn = e.target.closest('[data-index]');
     if (!btn) return;
