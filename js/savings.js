@@ -40,16 +40,7 @@
       ? `Savings jar: ${money(saved)} saved${goal > 0 ? ` of ${money(goal)}, ${pct}% done` : ''}`
       : `存錢筒，已存 ${money(saved)}${goal > 0 ? `，目標 ${money(goal)}，完成 ${pct}%` : ''}`);
 
-    const fold = $('piggy-log');
-    fold.hidden = !entries.length;
-    const row = (e) => `
-      <li class="piggy-log__row">
-        <span class="piggy-log__date">${esc(e.date || '')}</span>
-        <span class="piggy-log__note od-clamp-2">${esc(e.note || '')}</span>
-        <span class="piggy-log__amt${e.amount < 0 ? ' is-out' : ''}">${e.amount > 0 ? '+' : '−'}${Math.abs(e.amount).toLocaleString('en-US')}</span>
-      </li>`;
-    $('piggy-log-list').innerHTML = entries.map(row).join('');
-    $('piggy-log-count').textContent = T('存入紀錄 ({n})', { n: entries.length });
+    // 存入紀錄只用來加總，不顯示給訪客看
 
     root.setAttribute('aria-busy', 'false');
     // 下一個畫面才設定水位，才有注水動畫

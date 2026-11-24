@@ -399,13 +399,14 @@ window.Site = (() => {
       updated.hidden = false;
     }).catch(() => {});
 
-    // 瀏覽次數：每個瀏覽器分頁階段只算一次；本機預覽不計數
-    const COUNTER = 'https://api.counterapi.dev/v1/nickel1102-portfolio/visits';
+    // 瀏覽次數（CountAPI，免註冊）：每個瀏覽器分頁階段只算一次；本機預覽不計數
+    const COUNTER = 'https://countapi.mileshilliard.com/api/v1';
+    const KEY = 'nickel1102-portfolio-visits';
     let counted = false;
     try { counted = sessionStorage.getItem('counted') === '1'; } catch (e) { /* 無痕模式 */ }
     const live = /\.github\.io$/.test(location.hostname);
-    fetch(live && !counted ? `${COUNTER}/up` : COUNTER).then((r) => (r.ok ? r.json() : Promise.reject())).then((d) => {
-      const n = Number(d && d.count);
+    fetch(`${COUNTER}/${live && !counted ? 'hit' : 'get'}/${KEY}`).then((r) => (r.ok ? r.json() : Promise.reject())).then((d) => {
+      const n = Number(d && d.value);
       if (!Number.isFinite(n)) return;
       if (live) { try { sessionStorage.setItem('counted', '1'); } catch (e) { /* 無痕模式 */ } }
       views.textContent = T('瀏覽次數 {n}', { n: n.toLocaleString('en-US') });
