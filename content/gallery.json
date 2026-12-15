@@ -465,5 +465,54 @@
     "category": "illustration",
     "subcategory": "贈圖・換圖",
     "year": 2026
+  },
+  {
+    "title": "委託",
+    "image": "images/950702157_18102662516309482_8039414149044962532_n.jpg",
+    "category": "commission",
+    "subcategory": "半身",
+    "year": 2026
+  },
+  {
+    "title": "委託",
+    "image": "images/950701926_18102662525309482_5141364677761167610_n.jpg",
+    "category": "commission",
+    "subcategory": "半身",
+    "year": 2026
+  },
+  {
+    "title": "狗狗貓貓",
+    "image": "images/949552785_18102453038309482_7568505043588204914_n.jpg",
+    "category": "sketch",
+    "subcategory": "原創",
+    "year": 2026
+  },
+  {
+    "title": "塗鴉",
+    "image": "images/942112092_18101819126309482_6078186098212607946_n.jpg",
+    "category": "sketch",
+    "subcategory": "原創",
+    "year": 2026
+  },
+  {
+    "title": "贈圖",
+    "image": "images/927989513_18099738749309482_2968912846774418404_n.jpg",
+    "category": "illustration",
+    "subcategory": "贈圖・換圖",
+    "year": 2026
+  },
+  {
+    "title": "委託",
+    "image": "images/927989512_18099724514309482_1184942797301655542_n.jpg",
+    "category": "commission",
+    "subcategory": "Q版",
+    "year": 2026
+  },
+  {
+    "title": "委託",
+    "image": "images/930827961_18099724484309482_7648921544484925693_n.jpg",
+    "category": "commission",
+    "subcategory": "Q版",
+    "year": 2026
   }
 ]
